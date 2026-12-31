@@ -3,250 +3,156 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>香港人專屬 WhatsApp 祝壽神器｜椰樹牌長輩圖・廣東話賀詞・PNG生成器</title>
+  <title>香港人專屬 WhatsApp 祝壽神器｜椰樹牌撞色長輩圖・真確古詩詞</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet" />
 
-  <!-- =========================================================
-       Google AdSense 正式程式碼預留位：
-       等你嘅網站在 AdSense 後台顯示「準備好 (Ready)」後，
-       將 Google 提供的 <script async src="..."></script> 貼喺呢度。
-       ========================================================= -->
+  <!-- Google AdSense 驗證與核心腳本（全頁只載入一次） -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4517336104410961"
+          crossorigin="anonymous"></script>
 
   <style>
-    :root {
-      --font-sans: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --font-serif: 'Noto Serif TC', "DFKai-SB", "BiauKai", Georgia, serif;
-    }
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap');
 
     body {
-      font-family: var(--font-sans);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    /* ============================================================
-       主題一：椰樹牌原汁風 (Elder Meme / 新醜高飽和撞色)
-       ============================================================ */
+    /* =========================================================
+       預設主題：椰樹牌椰子汁風格（新醜風 / 高飽和撞色）
+       ========================================================= */
     body.theme-coconut {
       background-color: #000000;
       color: #ffff00;
-      background-image:
-        repeating-linear-gradient(
-          45deg,
-          rgba(255, 0, 0, 0.14) 0px,
-          rgba(255, 0, 0, 0.14) 12px,
-          transparent 12px,
-          transparent 24px
-        );
     }
-
-    .theme-coconut .coconut-header {
-      background: linear-gradient(90deg, #ff0000 0%, #ffff00 25%, #0000ff 50%, #ff0000 75%, #ffff00 100%);
-      border: 6px solid #ffff00;
-      box-shadow: 0 0 0 6px #ff0000, 0 10px 30px rgba(255, 255, 0, 0.35);
-    }
-
-    .theme-coconut .coconut-title-text {
-      color: #ffff00;
-      text-shadow:
-        -3px -3px 0 #ff0000,
-        3px -3px 0 #ff0000,
-        -3px 3px 0 #0000ff,
-        3px 3px 0 #0000ff,
-        0 6px 0 #000000;
-      letter-spacing: 0.04em;
-    }
-
-    .theme-coconut .panel-box {
-      background-color: #0d0d0d;
-      border: 4px solid #ffff00;
-      box-shadow: 6px 6px 0 #ff0000;
-      color: #ffffff;
-    }
-
-    .theme-coconut .card-item {
-      background: linear-gradient(135deg, #111111 0%, #1c0000 100%);
-      border: 3px solid #00ffff;
-      box-shadow: 4px 4px 0 #ff00ff;
-      color: #ffffff;
-    }
-
-    .theme-coconut .card-item:hover {
-      border-color: #ffff00;
-      transform: translateY(-2px);
-    }
-
-    .theme-coconut .btn-primary {
-      background: #ff0000;
-      color: #ffff00;
-      border: 3px solid #ffff00;
-      font-weight: 900;
-      text-shadow: 1px 1px 0 #000;
-      box-shadow: 3px 3px 0 #0000ff;
-    }
-    .theme-coconut .btn-primary:hover {
-      background: #ffff00;
-      color: #ff0000;
-      border-color: #ff0000;
-    }
-
-    .theme-coconut .btn-secondary {
-      background: #0000ff;
-      color: #ffffff;
-      border: 3px solid #00ffff;
-      font-weight: 800;
-    }
-    .theme-coconut .btn-secondary:hover {
-      background: #00ffff;
-      color: #000000;
-    }
-
-    .theme-coconut .btn-tab {
-      background: #1a1a1a;
-      color: #ffff00;
-      border: 2px solid #ff0000;
-      font-weight: 800;
-    }
-    .theme-coconut .btn-tab.active {
-      background: #ffff00;
-      color: #ff0000;
-      border-color: #0000ff;
-      box-shadow: 0 0 10px #ffff00;
-    }
-
-    .theme-coconut .input-field {
+    body.theme-coconut .ys-header {
       background: #000000;
-      color: #ffff00;
-      border: 3px solid #00ff00;
-      font-weight: 700;
+      border-bottom: 10px solid #ff0000;
+      box-shadow: 0 6px 0 #ffff00;
     }
-    .theme-coconut .input-field::placeholder {
+    body.theme-coconut .ys-card {
+      background-color: #050a24;
+      border: 6px solid #ffff00;
+      box-shadow: 0 0 0 4px #ff0000;
+      color: #ffffff;
+    }
+    body.theme-coconut .ys-card-blue {
+      background-color: #0000cc;
+      border: 6px solid #00ffff;
+      box-shadow: 0 0 0 4px #ffff00;
+      color: #ffffff;
+    }
+    body.theme-coconut .ys-title {
+      color: #ffff00;
+      text-shadow: 3px 3px 0 #ff0000, -1px -1px 0 #ff0000, 1px -1px 0 #ff0000, -1px 1px 0 #ff0000;
+    }
+    body.theme-coconut .ys-btn-primary {
+      background-color: #ff0000;
+      color: #ffff00;
+      border: 4px solid #ffff00;
+      font-weight: 900;
+    }
+    body.theme-coconut .ys-btn-primary:hover {
+      background-color: #e60000;
+      transform: translateY(-1px);
+    }
+    body.theme-coconut .ys-btn-secondary {
+      background-color: #ffff00;
+      color: #000000;
+      border: 4px solid #0044ff;
+      font-weight: 900;
+    }
+    body.theme-coconut .ys-input {
+      background-color: #000000;
+      color: #ffff00;
+      border: 3px solid #00ffff;
+    }
+    body.theme-coconut .ys-input::placeholder {
       color: #9ca3af;
     }
-
-    .theme-coconut .ad-slot {
-      background: repeating-linear-gradient(
-        -45deg,
-        #1a1a00,
-        #1a1a00 10px,
-        #2a0000 10px,
-        #2a0000 20px
-      );
-      border: 3px dashed #ffff00;
-      color: #ffff00;
-    }
-
-    .theme-coconut .seo-box {
-      background: #0f0f0f;
+    body.theme-coconut .ys-item-card {
+      background-color: #000000;
       border: 4px solid #ff0000;
-      color: #f3f4f6;
+      color: #ffffff;
+    }
+    body.theme-coconut .ys-item-card:hover {
+      border-color: #ffff00;
+    }
+    body.theme-coconut .ys-muted {
+      color: #d1d5db;
+    }
+    body.theme-coconut .ys-ad-box {
+      background-color: #111827;
+      border: 3px dashed #ffff00;
+    }
+    body.theme-coconut .ys-tag {
+      background-color: #ffff00;
+      color: #ff0000;
+      border: 2px solid #000000;
     }
 
-    .theme-coconut .marquee-bar {
-      background: #ff0000;
-      color: #ffff00;
-      border-top: 3px solid #ffff00;
-      border-bottom: 3px solid #ffff00;
-      font-weight: 900;
-    }
-
-    /* ============================================================
-       主題二：斯文簡約風 (Clean Modern Light Mode)
-       ============================================================ */
+    /* =========================================================
+       切換主題：斯文簡約風
+       ========================================================= */
     body.theme-clean {
-      background-color: #f6f4ef;
-      color: #1f2937;
+      background-color: #fafaf9;
+      color: #1c1917;
     }
-
-    .theme-clean .coconut-header {
-      background: linear-gradient(135deg, #ffffff 0%, #fef3c7 100%);
-      border: 1px solid #e5e7eb;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    body.theme-clean .ys-header {
+      background: linear-gradient(to right, #991b1b, #b91c1c, #b45309);
+      border-bottom: 1px solid #d6d3d1;
     }
-
-    .theme-clean .coconut-title-text {
-      color: #b91c1c;
-    }
-
-    .theme-clean .panel-box {
+    body.theme-clean .ys-card,
+    body.theme-clean .ys-card-blue {
       background-color: #ffffff;
-      border: 1px solid #e5e7eb;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
-      color: #1f2937;
+      border: 1px solid #e7e5e4;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+      color: #1c1917;
     }
-
-    .theme-clean .card-item {
-      background-color: #ffffff;
-      border: 1px solid #e5e7eb;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
-      color: #1f2937;
+    body.theme-clean .ys-title {
+      color: #7f1d1d;
+      text-shadow: none;
     }
-    .theme-clean .card-item:hover {
-      border-color: #d97706;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-    }
-
-    .theme-clean .btn-primary {
-      background: #b91c1c;
+    body.theme-clean .ys-btn-primary {
+      background-color: #b91c1c;
       color: #ffffff;
       border: 1px solid #991b1b;
       font-weight: 700;
     }
-    .theme-clean .btn-primary:hover {
-      background: #991b1b;
+    body.theme-clean .ys-btn-secondary {
+      background-color: #f59e0b;
+      color: #451a03;
+      border: 1px solid #d97706;
+      font-weight: 700;
+    }
+    body.theme-clean .ys-input {
+      background-color: #fafaf9;
+      color: #1c1917;
+      border: 1px solid #d6d3d1;
+    }
+    body.theme-clean .ys-item-card {
+      background-color: #fafaf9;
+      border: 1px solid #e7e5e4;
+      color: #1c1917;
+    }
+    body.theme-clean .ys-item-card:hover {
+      border-color: #f59e0b;
+      background-color: #ffffff;
+    }
+    body.theme-clean .ys-muted {
+      color: #57534e;
+    }
+    body.theme-clean .ys-ad-box {
+      background-color: #f5f5f4;
+      border: 1px solid #e7e5e4;
+    }
+    body.theme-clean .ys-tag {
+      background-color: #fef3c7;
+      color: #78350f;
+      border: 1px solid #fde68a;
     }
 
-    .theme-clean .btn-secondary {
-      background: #f3f4f6;
-      color: #1f2937;
-      border: 1px solid #d1d5db;
-      font-weight: 600;
-    }
-    .theme-clean .btn-secondary:hover {
-      background: #e5e7eb;
-    }
-
-    .theme-clean .btn-tab {
-      background: #ffffff;
-      color: #4b5563;
-      border: 1px solid #d1d5db;
-      font-weight: 600;
-    }
-    .theme-clean .btn-tab.active {
-      background: #b91c1c;
-      color: #ffffff;
-      border-color: #b91c1c;
-    }
-
-    .theme-clean .input-field {
-      background: #f9fafb;
-      color: #111827;
-      border: 1px solid #d1d5db;
-    }
-
-    .theme-clean .ad-slot {
-      background: #f3f4f6;
-      border: 2px dashed #9ca3af;
-      color: #4b5563;
-    }
-
-    .theme-clean .seo-box {
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      color: #374151;
-    }
-
-    .theme-clean .marquee-bar {
-      background: #fef3c7;
-      color: #92400e;
-      border-top: 1px solid #fcd34d;
-      border-bottom: 1px solid #fcd34d;
-      font-weight: 600;
-    }
-
-    /* 跑馬燈動畫 */
+    /* 跑馬燈 */
     @keyframes marquee {
       0% { transform: translateX(100%); }
       100% { transform: translateX(-100%); }
@@ -254,7 +160,7 @@
     .marquee-track {
       display: inline-block;
       white-space: nowrap;
-      animation: marquee 24s linear infinite;
+      animation: marquee 26s linear infinite;
     }
     .marquee-track:hover {
       animation-play-state: paused;
@@ -263,557 +169,642 @@
     /* WhatsApp 氣泡預覽 */
     .wa-bg {
       background-color: #e5ddd5;
-      background-image: radial-gradient(#d1c7bd 1px, transparent 1px);
+      background-image: radial-gradient(#cdc2b6 1px, transparent 1px);
       background-size: 16px 16px;
     }
     .wa-bubble {
       background-color: #dcf8c6;
       color: #111827;
       border-radius: 12px 2px 12px 12px;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
     }
 
-    /* Toast 提示 */
+    /* AdSense 容器防跳版 (CLS) */
+    .ad-container {
+      min-height: 90px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    /* Toast 動畫 */
     #toast {
       transition: opacity 0.25s ease, transform 0.25s ease;
     }
   </style>
 </head>
-<body class="theme-coconut min-h-screen antialiased pb-24 lg:pb-10">
+<body class="theme-coconut min-h-screen antialiased pb-14">
 
-  <!-- 頂部工具列：風格切換 + AI BYOK 設定 -->
-  <div class="w-full max-w-7xl mx-auto px-3 pt-3 flex flex-wrap items-center justify-between gap-2">
-    <div id="seasonalBadge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs sm:text-sm font-black bg-red-600 text-yellow-300 border-2 border-yellow-300 shadow">
-      <span>時令自動偵測中…</span>
-    </div>
-
-    <div class="flex flex-wrap items-center gap-2">
-      <button id="themeToggleBtn" type="button" class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold btn-secondary transition cursor-pointer flex items-center gap-1.5">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
-        <span id="themeToggleLabel">切換：斯文簡約</span>
-      </button>
-
-      <button id="openAiModalBtn" type="button" class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold btn-primary transition cursor-pointer flex items-center gap-1.5">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        <span>AI 進階設定 (自備 Key)</span>
-        <span id="aiStatusDot" class="w-2.5 h-2.5 rounded-full bg-gray-400 border border-white inline-block" title="未設定 API Key"></span>
-      </button>
-    </div>
-  </div>
-
-  <!-- 頁首橫幅：椰樹牌風格大標題 -->
-  <header class="w-full max-w-7xl mx-auto px-3 mt-3">
-    <div class="coconut-header rounded-2xl p-4 sm:p-6 text-center relative overflow-hidden">
-      <div class="inline-block bg-black text-yellow-300 border-2 border-yellow-300 px-3 py-0.5 rounded-full text-xs font-black mb-2 tracking-widest">
-        正宗香港地道・免註冊即用・即撳即 SEND WHATSAPP
+  <!-- 頂部導覽列（預設椰樹牌黑底紅框黃字） -->
+  <header class="ys-header text-white">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-[#ff0000] border-2 border-[#ffff00] text-[#ffff00] px-3 py-0.5 rounded-lg text-xs font-black mb-2">
+          <span>從細祝壽到大・2026 歲晚跨年香港專屬</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-black tracking-tight text-[#ffff00]" style="text-shadow: 3px 3px 0 #ff0000;">
+          香港人專屬 WhatsApp 祝壽神器
+        </h1>
+        <p class="text-xs sm:text-sm font-bold text-white mt-1.5">
+          真確古詩詞・傳統對聯・廣東話賀詞・4 大高對比長輩圖 PNG 即整即 Send
+        </p>
       </div>
-      <h1 class="coconut-title-text text-2xl sm:text-4xl lg:text-5xl font-black leading-tight">
-        香港人專屬 WHATSAPP 祝壽神器
-      </h1>
-      <p class="mt-2 text-sm sm:text-lg font-extrabold bg-black/75 text-white inline-block px-4 py-1 rounded-xl border border-yellow-300">
-        即揀即Send・龍馬精神・長輩圖／蓮花圖／廣東歌歌詞／藏頭詩一網打盡
-      </p>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="toggleThemeBtn" type="button" class="ys-btn-secondary px-4 py-2.5 rounded-xl text-xs sm:text-sm cursor-pointer transition">
+          切換斯文簡約風
+        </button>
+        <a href="#pngSection" class="ys-btn-primary px-4 py-2.5 rounded-xl text-xs sm:text-sm transition">
+          整長輩圖 PNG
+        </a>
+        <a href="#basketSection" class="bg-[#0000ff] hover:bg-blue-700 text-[#ffff00] border-4 border-[#00ffff] font-black px-4 py-2.5 rounded-xl text-xs sm:text-sm transition">
+          祝壽籃 (<span id="headerBasketCount">0</span>)
+        </a>
+      </div>
+    </div>
+
+    <!-- 喜慶跑馬燈 -->
+    <div class="bg-[#ff0000] border-t-4 border-[#ffff00] text-[#ffff00] text-xs sm:text-sm font-black py-1.5 overflow-hidden">
+      <div class="marquee-track">
+        隆重恭賀！祝全港壽星身體健康、龍馬精神、食極唔肥、打牌場場自摸！迎向 2027 新一年好運連連！本工具所有文字與圖片均於本機瀏覽器處理，私隱安全可靠。
+      </div>
     </div>
   </header>
 
-  <!-- 跑馬燈 -->
-  <div class="marquee-bar w-full overflow-hidden py-1.5 mt-3 text-xs sm:text-sm">
-    <div class="marquee-track">
-      🎊 祝各位壽星身體健康、龍馬精神、食極唔肥、打牌場場自摸、年年有今日、歲歲有今朝！🔥 唔想次次齋講「生日快樂」？即刻用下面「祝壽籃」執好再一鍵生成椰樹牌 PNG 圖丟入家族 WhatsApp 群組！
+  <!-- Google AdSense 廣告位 #1：頂部 -->
+  <div class="max-w-7xl mx-auto px-4 mt-5">
+    <div class="ad-container ys-ad-box rounded-xl flex flex-col items-center justify-center p-1">
+      <span class="text-[10px] ys-muted uppercase tracking-wider mb-1">廣告</span>
+      <!-- 頂部 -->
+      <ins class="adsbygoogle"
+           style="display:block; width:100%;"
+           data-ad-client="ca-pub-4517336104410961"
+           data-ad-slot="1883697654"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
     </div>
   </div>
 
-  <!-- Google AdSense 廣告位 #1：頂部橫幅 (Header Banner) -->
-  <div class="w-full max-w-7xl mx-auto px-3 mt-4">
-    <!-- =========================================================
-         AdSense Slot #1: 頂部橫幅 (建議電腦 728x90 / 手機 320x50)
-         將你的 <ins class="adsbygoogle" ...></ins> 貼入下面 div 內
-         ========================================================= -->
-    <div class="ad-slot rounded-xl p-3 text-center flex flex-col items-center justify-center min-h-[76px]">
-      <span class="text-xs font-bold uppercase tracking-wider opacity-90">Google AdSense 廣告位 #1（頂部橫幅 728×90 / 手機 320×50）</span>
-      <span class="text-[11px] opacity-75 mt-0.5">正式上線並通過審核後，此處會自動顯示廣告</span>
-    </div>
-  </div>
-
-  <!-- 個人化輸入列 (壽星稱呼 / 歲數 / 自己署名) -->
-  <section class="w-full max-w-7xl mx-auto px-3 mt-4">
-    <div class="panel-box rounded-2xl p-4">
+  <!-- 第一步：壽星個人化設定 -->
+  <section class="max-w-7xl mx-auto px-4 mt-5">
+    <div class="ys-card rounded-2xl p-4 sm:p-5">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-        <h2 class="text-base sm:text-lg font-black flex items-center gap-2">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-          第一步：填寫壽星資料（即時自動套用到所有祝賀語同 PNG 圖）
+        <h2 class="ys-title text-lg sm:text-xl font-black">
+          第一步：填寫壽星資料（即時同步到賀詞庫與 PNG 圖）
         </h2>
-        <button id="randomLuckyBtn" type="button" class="btn-primary px-3 py-1.5 rounded-xl text-xs sm:text-sm cursor-pointer flex items-center gap-1.5">
-          <span>🎲 求支祝壽籤（隨機抽）</span>
+        <button id="randomLuckyBtn" type="button" class="ys-btn-primary text-xs sm:text-sm px-4 py-2 rounded-xl cursor-pointer transition">
+          隨機抽一條賀詞
         </button>
       </div>
-
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <div>
-          <label for="recipientInput" class="block text-xs font-bold mb-1">壽星稱呼（例如：陳太、表姨媽、阿強）</label>
-          <input id="recipientInput" type="text" value="陳太" placeholder="輸入壽星稱呼" class="input-field w-full rounded-xl px-3 py-2 text-sm focus:outline-none" />
+          <label for="recipientInput" class="block text-xs font-black mb-1">壽星稱呼</label>
+          <input id="recipientInput" type="text" value="陳太" placeholder="例如：媽媽、陳太、老友" class="ys-input w-full rounded-xl px-3 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-yellow-400" />
         </div>
         <div>
-          <label for="ageInput" class="block text-xs font-bold mb-1">歲數／大壽（選填，例如：60大壽、30歲）</label>
-          <input id="ageInput" type="text" value="60大壽" placeholder="例如：60大壽" class="input-field w-full rounded-xl px-3 py-2 text-sm focus:outline-none" />
+          <label for="ageInput" class="block text-xs font-black mb-1">歲數／大壽（選填）</label>
+          <input id="ageInput" type="text" value="60大壽" placeholder="例如：60大壽、18歲" class="ys-input w-full rounded-xl px-3 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-yellow-400" />
         </div>
         <div>
-          <label for="senderInput" class="block text-xs font-bold mb-1">自己署名（例如：阿明全家、契仔）</label>
-          <input id="senderInput" type="text" value="阿明全家" placeholder="輸入你的署名" class="input-field w-full rounded-xl px-3 py-2 text-sm focus:outline-none" />
+          <label for="senderInput" class="block text-xs font-black mb-1">你的署名（選填）</label>
+          <input id="senderInput" type="text" value="阿明全家" placeholder="例如：阿明全家、契仔" class="ys-input w-full rounded-xl px-3 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-yellow-400" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 主工作區：左邊祝壽詞庫 + 右邊組裝台 (桌面版並排，手機版上下排列) -->
-  <main class="w-full max-w-7xl mx-auto px-3 mt-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+  <!-- 主工作區：左欄賀詞庫 + 右欄祝壽籃 -->
+  <main class="max-w-7xl mx-auto px-4 mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
-    <!-- 左欄 (7/12)：祝壽詞庫 + AI 生成區 + IG/YouTube 靈感捷徑 -->
-    <div class="lg:col-span-7 space-y-5">
+    <!-- 左欄：詞庫 + BYOK AI -->
+    <div class="lg:col-span-7 space-y-6">
 
-      <!-- 詞庫面板 -->
-      <section class="panel-box rounded-2xl p-4">
+      <!-- 賀詞庫 -->
+      <section class="ys-card rounded-2xl p-4 sm:p-5">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <h2 class="text-base sm:text-lg font-black">第二步：揀選祝賀語句、詩詞、歌詞、Emoji</h2>
-          <span id="greetingCountBadge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-yellow-400 text-black">共 0 條</span>
+          <h2 class="ys-title text-lg sm:text-xl font-black">
+            第二步：揀選真確古詩詞、香港地道賀詞與 Emoji
+          </h2>
+          <span id="greetingCountBadge" class="ys-tag text-xs font-black px-3 py-1 rounded-full">共 0 條</span>
         </div>
 
-        <!-- 分類標籤列 -->
+        <!-- 保留出處開關 -->
+        <label class="inline-flex items-center gap-2 text-xs font-bold mb-3 cursor-pointer select-none">
+          <input id="globalSourceChk" type="checkbox" checked class="w-4 h-4 accent-red-600 rounded" />
+          <span>加入祝壽籃及複製時，保留古詩詞／對聯出處</span>
+        </label>
+
+        <!-- 分類標籤 -->
         <div id="categoryTabs" class="flex flex-wrap gap-2 mb-4"></div>
 
-        <!-- 詞句卡片列表 (含 AdSense In-Feed 廣告位 #2) -->
+        <!-- 詞句列表 -->
         <div id="greetingList" class="space-y-3"></div>
       </section>
 
-      <!-- AI 度身訂造祝壽文 / 藏頭詩區塊 (BYOK) -->
-      <section class="panel-box rounded-2xl p-4">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-          <h2 class="text-base sm:text-lg font-black">✨ AI 度身訂造祝壽文／藏頭詩（自備 Key 專用）</h2>
-          <span id="aiPanelStatus" class="text-xs font-bold px-2 py-0.5 rounded-full bg-gray-600 text-white">尚未填入 API Key</span>
-        </div>
-        <p class="text-xs opacity-85 mb-3">輸入壽星嘅興趣或特徵（例如：鍾意打麻雀、行山、飲凍檸茶），AI 會幫你用廣東話度身作賀詞！</p>
+      <!-- 可摺疊 BYOK Gemini API Key 面板 -->
+      <section class="ys-card rounded-2xl overflow-hidden">
+        <button id="toggleAiPanelBtn" type="button" class="w-full px-4 sm:px-5 py-3.5 flex items-center justify-between text-left cursor-pointer">
+          <div class="flex items-center gap-2">
+            <span class="font-black text-sm sm:text-base">進階功能：AI 度身訂造祝壽詞（自備 Gemini API Key）</span>
+            <span id="aiStatusBadge" class="text-[11px] font-black px-2 py-0.5 rounded-full bg-stone-700 text-yellow-300">選用</span>
+          </div>
+          <svg id="aiChevron" class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
 
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-3">
-          <input id="aiKeywordsInput" type="text" placeholder="關鍵字：打麻雀、行山、退休…" class="input-field sm:col-span-2 rounded-xl px-3 py-2 text-sm focus:outline-none" />
-          <select id="aiStyleSelect" class="input-field rounded-xl px-3 py-2 text-sm focus:outline-none">
-            <option value="椰樹牌長輩圖誇張風">椰樹牌長輩圖風</option>
-            <option value="搞笑玩膠廣東話潮語">搞笑玩膠廣東話</option>
-            <option value="藏頭詩（用壽星名開頭）">藏頭詩（壽星名）</option>
-            <option value="得體溫馨上司長輩風">得體溫馨賀詞</option>
-          </select>
-        </div>
+        <div id="aiPanelBody" class="hidden p-4 sm:p-5 border-t-2 border-yellow-400/50 space-y-3">
+          <p class="text-xs ys-muted leading-relaxed">
+            此功能採用 <strong>BYOK (Bring Your Own Key)</strong> 模式，你的 API Key 只會儲存於本機瀏覽器 <code>localStorage</code>，絕不會傳送到任何第三方伺服器。
+            如未有 Key，可前往 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="underline font-bold text-amber-400">Google AI Studio</a> 免費申請。
+          </p>
 
-        <div class="flex flex-wrap gap-2">
-          <button id="aiGenerateBtn" type="button" class="btn-primary px-4 py-2 rounded-xl text-sm cursor-pointer">
-            即時用 Gemini 生成賀詞
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="apiKeyInput" type="password" placeholder="貼上你的 Gemini API Key (AIzaSy...)" class="ys-input flex-1 rounded-xl px-3 py-2 text-sm focus:outline-none" />
+            <button id="saveApiKeyBtn" type="button" class="ys-btn-secondary px-4 py-2 rounded-xl text-sm cursor-pointer">儲存 Key</button>
+            <button id="clearApiKeyBtn" type="button" class="bg-stone-700 hover:bg-stone-600 text-white font-bold px-3 py-2 rounded-xl text-sm cursor-pointer">清除</button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
+            <input id="aiKeywordsInput" type="text" placeholder="壽星興趣：打麻雀、行山、飲茶…" class="ys-input sm:col-span-2 rounded-xl px-3 py-2 text-sm focus:outline-none" />
+            <select id="aiStyleSelect" class="ys-input rounded-xl px-3 py-2 text-sm focus:outline-none">
+              <option value="搞笑玩膠廣東話">搞笑廣東話風</option>
+              <option value="長輩圖喜慶誇張風">長輩圖誇張風</option>
+              <option value="藏頭詩（用壽星稱呼）">藏頭詩</option>
+              <option value="得體溫馨職場長輩風">得體溫馨風</option>
+            </select>
+          </div>
+
+          <button id="aiGenerateBtn" type="button" class="ys-btn-primary w-full sm:w-auto px-5 py-2.5 rounded-xl text-sm cursor-pointer transition">
+            生成專屬廣東話賀詞
           </button>
-          <button id="aiQuickOpenKeyBtn" type="button" class="btn-secondary px-4 py-2 rounded-xl text-sm cursor-pointer">
-            輸入／管理我的 API Key
-          </button>
-        </div>
 
-        <div id="aiResultBox" class="hidden mt-3 p-3 rounded-xl border-2 border-yellow-400 bg-black/40 text-sm whitespace-pre-wrap"></div>
-        <div id="aiResultActions" class="hidden mt-2 flex flex-wrap gap-2">
-          <button id="aiAddToBasketBtn" type="button" class="btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer">＋ 加入祝壽籃</button>
-          <button id="aiApplyToCanvasBtn" type="button" class="btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer">套用到 PNG 整圖</button>
-          <button id="aiCopyResultBtn" type="button" class="btn-primary px-3 py-1.5 rounded-lg text-xs cursor-pointer">複製 AI 賀詞</button>
-        </div>
-      </section>
-
-      <!-- IG / YouTube 影片靈感捷徑 -->
-      <section class="panel-box rounded-2xl p-4">
-        <h2 class="text-base sm:text-lg font-black mb-1">🎬 IG Reels ／ YouTube 祝壽影片靈感捷徑</h2>
-        <p class="text-xs opacity-85 mb-3">想搵爆笑或者感人嘅祝壽短片直接轉發去 WhatsApp？撳下面捷徑即刻跳去搜尋：</p>
-        <div class="flex flex-wrap gap-2">
-          <a href="https://www.instagram.com/explore/tags/%E9%A6%99%E6%B8%AF%E7%A5%9D%E5%A3%BD/" target="_blank" rel="noopener noreferrer" class="btn-secondary px-3 py-2 rounded-xl text-xs font-bold">IG #香港祝壽</a>
-          <a href="https://www.instagram.com/explore/tags/%E7%94%9F%E6%97%A5%E5%BF%AB%E6%A8%82/" target="_blank" rel="noopener noreferrer" class="btn-secondary px-3 py-2 rounded-xl text-xs font-bold">IG #生日快樂</a>
-          <a href="https://www.instagram.com/explore/tags/%E9%95%B7%E8%BC%A9%E7%94%9F%E6%97%A5/" target="_blank" rel="noopener noreferrer" class="btn-secondary px-3 py-2 rounded-xl text-xs font-bold">IG #長輩生日</a>
-          <a href="https://www.youtube.com/results?search_query=%E5%BB%A3%E6%9D%B1%E8%A9%B1+%E7%94%9F%E6%97%A5%E5%BF%AB%E6%A8%82+%E6%AD%8C" target="_blank" rel="noopener noreferrer" class="btn-primary px-3 py-2 rounded-xl text-xs font-bold">YouTube 廣東話生日歌</a>
-          <a href="https://www.youtube.com/results?search_query=%E7%A5%9D%E5%A3%BD+%E9%95%B7%E8%BC%A9+%E5%BD%B1%E7%89%87" target="_blank" rel="noopener noreferrer" class="btn-primary px-3 py-2 rounded-xl text-xs font-bold">YouTube 賀壽短片</a>
+          <div id="aiResultBox" class="hidden p-3.5 rounded-xl bg-black/60 border-2 border-yellow-400 text-sm text-white whitespace-pre-wrap leading-relaxed"></div>
+          <div id="aiResultActions" class="hidden flex flex-wrap gap-2">
+            <button id="aiAddBtn" type="button" class="ys-btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer">加入祝壽籃</button>
+            <button id="aiToCanvasBtn" type="button" class="bg-amber-500 hover:bg-amber-600 text-black font-black px-3 py-1.5 rounded-lg text-xs cursor-pointer">套用到 PNG 圖</button>
+            <button id="aiCopyBtn" type="button" class="ys-btn-primary px-3 py-1.5 rounded-lg text-xs cursor-pointer">複製賀詞</button>
+          </div>
         </div>
       </section>
     </div>
 
-    <!-- 右欄 (5/12)：祝壽剪貼簿組裝台 + WhatsApp 氣泡預覽 -->
-    <aside class="lg:col-span-5 lg:sticky lg:top-4 space-y-5">
-      <section class="panel-box rounded-2xl p-4">
+    <!-- 右欄：祝壽籃組裝台 + AdSense 廣告位 #2 -->
+    <aside id="basketSection" class="lg:col-span-5 lg:sticky lg:top-4 space-y-6">
+      <section class="ys-card-blue rounded-2xl p-4 sm:p-5">
         <div class="flex items-center justify-between gap-2 mb-3">
-          <h2 class="text-base sm:text-lg font-black flex items-center gap-1.5">
-            <span>🧺 祝壽剪貼簿／組裝台</span>
-            <span id="basketCount" class="text-xs px-2 py-0.5 rounded-full bg-red-600 text-yellow-300 font-black">0</span>
+          <h2 class="ys-title text-lg sm:text-xl font-black flex items-center gap-2">
+            <span>祝壽籃（組裝台）</span>
+            <span id="basketCountBadge" class="bg-[#ff0000] text-[#ffff00] border-2 border-[#ffff00] text-xs font-black px-2.5 py-0.5 rounded-full">0</span>
           </h2>
-          <button id="clearBasketBtn" type="button" class="text-xs underline opacity-80 hover:opacity-100 cursor-pointer">清空</button>
+          <button id="clearBasketBtn" type="button" class="text-xs font-bold underline hover:text-yellow-300 cursor-pointer">清空全部</button>
         </div>
 
-        <!-- 合併 / 分段模式切換 -->
-        <div class="flex items-center gap-2 mb-3 text-xs font-bold">
-          <span>排列方式：</span>
-          <button id="modeMergeBtn" type="button" class="btn-tab active px-2.5 py-1 rounded-lg cursor-pointer">合併成一段</button>
-          <button id="modeSplitBtn" type="button" class="btn-tab px-2.5 py-1 rounded-lg cursor-pointer">分段空行</button>
-        </div>
-
-        <!-- 已收藏項目清單 -->
-        <div id="basketItems" class="space-y-2 max-h-60 overflow-y-auto pr-1 mb-4">
-          <div class="text-xs opacity-75 text-center py-6 border-2 border-dashed border-current rounded-xl">
-            祝壽籃仲係空嘅！喺左邊撳「＋ 加入祝壽籃」就可以一次過執齊晒再 Send。
+        <!-- 合併/分段 & 出處切換 -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs font-bold">
+          <div class="flex items-center gap-1.5">
+            <span>排版：</span>
+            <button id="modeMergeBtn" type="button" class="px-2.5 py-1 rounded-lg border-2 bg-[#ff0000] text-[#ffff00] border-[#ffff00] cursor-pointer">合併一段</button>
+            <button id="modeSplitBtn" type="button" class="px-2.5 py-1 rounded-lg border-2 bg-black text-white border-white/50 cursor-pointer">分段空行</button>
           </div>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+            <input id="basketSourceChk" type="checkbox" checked class="w-4 h-4 accent-yellow-400 rounded" />
+            <span>保留古詩詞出處</span>
+          </label>
         </div>
 
-        <!-- 模擬 WhatsApp 氣泡預覽 -->
-        <div class="rounded-xl overflow-hidden border-2 border-emerald-700 mb-3">
+        <!-- 已選清單 -->
+        <div id="basketItems" class="space-y-2 max-h-64 overflow-y-auto pr-1 mb-4"></div>
+
+        <!-- WhatsApp 氣泡即時預覽 -->
+        <div class="rounded-xl overflow-hidden border-2 border-[#25D366] mb-3 shadow-inner">
           <div class="bg-[#075e54] text-white px-3 py-1.5 text-xs font-bold flex items-center justify-between">
-            <span>WhatsApp 預覽效果</span>
-            <span class="opacity-80">12:49 PM</span>
+            <span>WhatsApp 對話氣泡預覽</span>
+            <span class="opacity-80">即時更新</span>
           </div>
-          <div class="wa-bg p-3 min-h-[96px]">
-            <div class="wa-bubble p-2.5 text-xs sm:text-sm whitespace-pre-wrap break-words leading-relaxed" id="waPreviewText">敬祝 陳太 60大壽身體健康！🎉
-
-阿明全家 敬賀</div>
+          <div class="wa-bg p-3 min-h-[92px]">
+            <div id="waPreviewText" class="wa-bubble p-2.5 text-xs sm:text-sm whitespace-pre-wrap break-words leading-relaxed font-medium"></div>
           </div>
         </div>
 
-        <!-- 複製 / 直接開啟 WhatsApp -->
+        <!-- 複製與 WhatsApp 傳送 -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-          <button id="copyAllBtn" type="button" class="btn-primary py-2.5 px-3 rounded-xl text-sm cursor-pointer">
-            📋 一鍵複製全部文字
+          <button id="copyAllBtn" type="button" class="ys-btn-primary py-2.5 px-3 rounded-xl text-sm shadow cursor-pointer transition">
+            一鍵複製全部文字
           </button>
-          <button id="openWhatsappBtn" type="button" class="bg-[#25D366] hover:bg-[#1ebe57] text-black font-black border-2 border-black py-2.5 px-3 rounded-xl text-sm cursor-pointer transition">
-            💬 開啟 WhatsApp 傳送
+          <button id="openWhatsappBtn" type="button" class="bg-[#25D366] hover:bg-[#1ebe57] text-black border-2 border-black font-black py-2.5 px-3 rounded-xl text-sm shadow cursor-pointer transition">
+            開啟 WhatsApp 傳送
           </button>
         </div>
+        <button id="syncBasketToCanvasBtn" type="button" class="ys-btn-secondary mt-2 w-full py-2 rounded-xl text-xs cursor-pointer transition">
+          將祝壽籃內容同步到下方 PNG 長輩圖
+        </button>
       </section>
+
+      <!-- Google AdSense 廣告位 #2：組裝台下 -->
+      <div class="ad-container ys-ad-box rounded-xl flex flex-col items-center justify-center p-1">
+        <span class="text-[10px] ys-muted uppercase tracking-wider mb-1">廣告</span>
+        <!-- 組裝台下 -->
+        <ins class="adsbygoogle"
+             style="display:block; width:100%;"
+             data-ad-client="ca-pub-4517336104410961"
+             data-ad-slot="9379044291"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
     </aside>
   </main>
 
-  <!-- HTML5 Canvas PNG 祝壽圖生成器 -->
-  <section id="pngGeneratorSection" class="w-full max-w-7xl mx-auto px-3 mt-6">
-    <div class="panel-box rounded-2xl p-4 sm:p-6">
+  <!-- 800×800 Canvas PNG 祝壽圖生成器（固定 4 大高對比風格） -->
+  <section id="pngSection" class="max-w-7xl mx-auto px-4 mt-6">
+    <div class="ys-card rounded-2xl p-4 sm:p-6">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
         <div>
-          <h2 class="text-lg sm:text-2xl font-black">🖼️ PNG 祝壽圖生成器（即整即下載・直送 WhatsApp）</h2>
-          <p class="text-xs sm:text-sm opacity-85">揀個款式再打字，本機即時生成 800×800 高清 PNG，免伺服器、唔會留底！</p>
+          <h2 class="ys-title text-xl sm:text-2xl font-black">
+            第三步：800×800 高清長輩圖 PNG 生成器
+          </h2>
+          <p class="text-xs sm:text-sm ys-muted mt-0.5">
+            固定 4 大高飽和撞色風格；如有自備高清底圖，放入 <code>./assets/</code> 或直接按「上傳自訂底圖」即可套用。
+          </p>
         </div>
-        <button id="canvasRandomBtn" type="button" class="btn-secondary px-3 py-1.5 rounded-xl text-xs sm:text-sm cursor-pointer">
-          🎲 隨機換賀詞
+        <button id="canvasRandomBtn" type="button" class="ys-btn-secondary text-xs sm:text-sm px-4 py-2 rounded-xl cursor-pointer">
+          隨機換金句
         </button>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        <!-- 左邊：控制選項 -->
-        <div class="lg:col-span-5 space-y-3">
+        <!-- 左：控制面板 -->
+        <div class="lg:col-span-5 space-y-4">
           <div>
-            <label class="block text-xs font-bold mb-1.5">選擇經典長輩／文青款式（6 款）</label>
-            <div id="styleSelector" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-2">
-              <button type="button" data-style="coconut" class="style-btn btn-tab active px-2.5 py-2 rounded-xl text-xs cursor-pointer">1. 椰樹牌原汁風</button>
-              <button type="button" data-style="lotus" class="style-btn btn-tab px-2.5 py-2 rounded-xl text-xs cursor-pointer">2. 經典蓮花佛光風</button>
-              <button type="button" data-style="teahouse" class="style-btn btn-tab px-2.5 py-2 rounded-xl text-xs cursor-pointer">3. 懷舊茶樓紅金大壽</button>
-              <button type="button" data-style="neon" class="style-btn btn-tab px-2.5 py-2 rounded-xl text-xs cursor-pointer">4. 香港霓虹燈管風</button>
-              <button type="button" data-style="minimal" class="style-btn btn-tab px-2.5 py-2 rounded-xl text-xs cursor-pointer">5. 極簡雜誌封面風</button>
-              <button type="button" data-style="ink" class="style-btn btn-tab px-2.5 py-2 rounded-xl text-xs cursor-pointer">6. 水墨書法詩詞風</button>
+            <label class="block text-xs font-black mb-2">選擇風格（固定 4 款，預設椰樹牌）</label>
+            <div id="styleSelector" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button type="button" data-style="coconut" class="style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-black border-4 border-[#ffff00] bg-black text-[#ffff00] text-left cursor-pointer transition">
+                1. 椰樹牌椰子汁風格
+              </button>
+              <button type="button" data-style="dragon_phoenix" class="style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold border-2 border-red-400 bg-red-950 text-amber-200 text-left cursor-pointer transition">
+                2. 龍鳳呈祥金碧輝煌
+              </button>
+              <button type="button" data-style="longevity_bun" class="style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold border-2 border-pink-400 bg-pink-950 text-pink-100 text-left cursor-pointer transition">
+                3. 壽桃牌賀壽風格
+              </button>
+              <button type="button" data-style="lotus_peace" class="style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold border-2 border-emerald-400 bg-emerald-950 text-emerald-100 text-left cursor-pointer transition">
+                4. 荷花圖平安風格
+              </button>
             </div>
           </div>
 
-          <div>
-            <label for="canvasTitleInput" class="block text-xs font-bold mb-1">頂部大標（Header）</label>
-            <input id="canvasTitleInput" type="text" value="隆重恭賀・龍馬精神" class="input-field w-full rounded-xl px-3 py-2 text-sm" />
+          <!-- 上傳自訂高清底圖 -->
+          <div class="p-3 rounded-xl bg-black/40 border-2 border-yellow-400/70">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <label for="customBgUpload" class="text-xs font-black text-yellow-300">
+                上傳自訂底圖即時測試（JPG / PNG / WebP）
+              </label>
+              <button id="resetBgUploadBtn" type="button" class="hidden text-[11px] font-bold text-red-400 underline cursor-pointer">
+                還原預設底圖
+              </button>
+            </div>
+            <input id="customBgUpload" type="file" accept="image/*" class="mt-2 block w-full text-xs ys-muted file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-black file:bg-yellow-400 file:text-black hover:file:bg-yellow-300 cursor-pointer" />
           </div>
 
           <div>
-            <label for="canvasBodyInput" class="block text-xs font-bold mb-1">主要祝賀語句</label>
-            <textarea id="canvasBodyInput" rows="3" class="input-field w-full rounded-xl px-3 py-2 text-sm">祝身體健康・食極唔肥・打牌場場自摸・日日笑口常開！</textarea>
+            <label for="canvasTitleInput" class="block text-xs font-black mb-1">頂部大標</label>
+            <input id="canvasTitleInput" type="text" value="隆重恭賀・龍馬精神" class="ys-input w-full rounded-xl px-3 py-2 text-sm font-bold focus:outline-none" />
           </div>
 
           <div>
-            <label for="canvasFooterInput" class="block text-xs font-bold mb-1">底部賣點／備註（可改）</label>
-            <input id="canvasFooterInput" type="text" value="正宗香港製造・年年有今日・歲歲有今朝" class="input-field w-full rounded-xl px-3 py-2 text-sm" />
+            <label for="canvasBodyInput" class="block text-xs font-black mb-1">祝壽金句（可手動修改或由祝壽籃同步）</label>
+            <textarea id="canvasBodyInput" rows="3" class="ys-input w-full rounded-xl px-3 py-2 text-sm font-bold focus:outline-none">身體健康・食極唔肥・打牌場場自摸・日日笑口常開！</textarea>
           </div>
 
-          <button id="downloadPngBtn" type="button" class="btn-primary w-full py-3 rounded-xl text-base cursor-pointer shadow-lg">
-            ⬇️ 下載 PNG 祝壽圖 (800×800)
-          </button>
-          <button id="previewImageModalBtn" type="button" class="btn-secondary w-full py-2.5 rounded-xl text-sm cursor-pointer">
-            📱 預覽／長按儲存圖片（手機推薦）
-          </button>
-          <p class="text-[11px] opacity-75 text-center">如喺預覽視窗或手機內置瀏覽器未能自動下載，撳完會彈出高清圖片畀你長按儲存！</p>
+          <div>
+            <label for="canvasFooterInput" class="block text-xs font-black mb-1">底部對聯／賣點</label>
+            <input id="canvasFooterInput" type="text" value="福如東海長流水・壽比南山不老松" class="ys-input w-full rounded-xl px-3 py-2 text-sm font-bold focus:outline-none" />
+          </div>
+
+          <!-- 安全防 Refresh 下載按鈕 -->
+          <div class="space-y-2 pt-1">
+            <button id="downloadPngBtn" type="button" class="ys-btn-primary w-full py-3.5 rounded-xl text-base shadow-lg cursor-pointer transition">
+              下載 PNG 祝壽圖（800×800）
+            </button>
+            <button id="openModalOnlyBtn" type="button" class="ys-btn-secondary w-full py-2.5 rounded-xl text-sm cursor-pointer transition">
+              打開高清圖片視窗（手機長按儲存）
+            </button>
+            <p class="text-[11px] ys-muted text-center">
+              撳下載會同時彈出乾淨無廣告嘅高清圖片視窗，方便 iPhone / Android / WhatsApp 直接長按儲存。
+            </p>
+          </div>
         </div>
 
-        <!-- 右邊：即時 Canvas 預覽 -->
+        <!-- 右：即時 Canvas 預覽 -->
         <div class="lg:col-span-7 flex flex-col items-center">
-          <div class="w-full max-w-[460px] aspect-square rounded-2xl overflow-hidden border-4 border-yellow-400 shadow-2xl bg-black">
+          <div class="w-full max-w-[460px] aspect-square rounded-2xl overflow-hidden border-4 border-[#ffff00] shadow-2xl bg-black">
             <canvas id="greetingCanvas" width="800" height="800" class="w-full h-full block"></canvas>
           </div>
+          <p id="bgLoadHint" class="text-[11px] ys-muted mt-2 text-center">
+            目前顯示：1. 椰樹牌椰子汁風格（原汁高飽和撞色 Canvas 版）
+          </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Google AdSense 廣告位 #3：底部／Multiplex 廣告 -->
-  <div class="w-full max-w-7xl mx-auto px-3 mt-6">
-    <!-- =========================================================
-         AdSense Slot #3: 頁底／下載區下方橫幅 (Multiplex / Responsive)
-         將你的 <ins class="adsbygoogle" ...></ins> 貼入下面 div 內
-         ========================================================= -->
-    <div class="ad-slot rounded-xl p-4 text-center flex flex-col items-center justify-center min-h-[100px]">
-      <span class="text-xs font-bold uppercase tracking-wider opacity-90">Google AdSense 廣告位 #3（頁底 Multiplex / 回應式廣告）</span>
-      <span class="text-[11px] opacity-75 mt-1">用戶整完圖準備離開時最當眼嘅黃金位置</span>
+  <!-- Google AdSense 廣告位 #3：底部 -->
+  <div class="max-w-7xl mx-auto px-4 mt-6">
+    <div class="ad-container ys-ad-box rounded-xl flex flex-col items-center justify-center p-1">
+      <span class="text-[10px] ys-muted uppercase tracking-wider mb-1">廣告</span>
+      <!-- 底部 -->
+      <ins class="adsbygoogle"
+           style="display:block; width:100%;"
+           data-ad-client="ca-pub-4517336104410961"
+           data-ad-slot="9156305130"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
     </div>
   </div>
 
-  <!-- 香港賀壽文化與廣東話祝壽詞小百科（提升 AdSense 審核通過率） -->
-  <section class="w-full max-w-7xl mx-auto px-3 mt-6">
-    <article class="seo-box rounded-2xl p-5 sm:p-8 space-y-4 leading-relaxed text-sm">
-      <h2 class="text-xl sm:text-2xl font-black border-b pb-2 border-current">香港賀壽文化與廣東話祝壽詞小百科</h2>
-      <p>
-        喺香港，生日同「做大壽」非常講究輩分、語氣同吉利意頭。無論係喺家族 WhatsApp 群組發送一張充滿懷舊味嘅「長輩圖」，定係為上司、朋友送上一句得體又唔肉麻嘅廣東話祝福，用啱稱呼同祝賀詞都可以令壽星份外開心。
+  <!-- 香港賀壽文化小百科 -->
+  <section class="max-w-7xl mx-auto px-4 mt-6">
+    <article class="ys-card rounded-2xl p-5 sm:p-7 space-y-4 leading-relaxed text-sm">
+      <h2 class="ys-title text-xl sm:text-2xl font-black border-b-2 border-yellow-400/50 pb-2">
+        香港賀壽文化小百科
+      </h2>
+      <p class="ys-muted">
+        喺香港，生日同「做大壽」非常講究輩分、意頭同語氣。無論係喺家族 WhatsApp 群組發送一張高對比、搶眼又吉利嘅「長輩圖」，定係寫一句真誠得體嘅廣東話祝福，配搭有真確出處嘅古詩詞或傳統壽聯，都更能表達心意。
       </p>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
-        <div class="p-4 rounded-xl border border-current/25">
-          <h3 class="font-black text-base mb-2">一、傳統大壽歲數雅稱</h3>
-          <ul class="space-y-1 list-disc list-inside text-xs sm:text-sm opacity-90">
-            <li><strong>五十歲（知天命）</strong>：人生經驗豐富，通透豁達。</li>
-            <li><strong>六十歲（花甲）</strong>：一甲子重啟，香港家庭最重視嘅大壽。</li>
-            <li><strong>七十歲（古稀）</strong>：福壽雙全，最適合講「福如東海，壽比南山」。</li>
-            <li><strong>八十歲（杖朝／傘壽）</strong>：兒孫滿堂，適合寫「松鶴延年」。</li>
-            <li><strong>九十歲（鮐背／卒壽）</strong>：德高望重，頤養天年。</li>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-1">
+        <div class="p-4 rounded-xl bg-black/30 border-2 border-yellow-400/60">
+          <h3 class="font-black text-yellow-300 mb-2">常見大壽歲數雅稱</h3>
+          <ul class="space-y-1 list-disc list-inside text-xs sm:text-sm ys-muted">
+            <li><strong>五十歲（知天命）</strong>：人生經驗豐富，處事通透。</li>
+            <li><strong>六十歲（花甲）</strong>：一甲子重開，最受香港家庭重視。</li>
+            <li><strong>七十歲（古稀）</strong>：出自杜甫《曲江》，適合寫「壽比南山」。</li>
+            <li><strong>八十歲（杖朝／傘壽）</strong>：福澤深厚，兒孫滿堂。</li>
+            <li><strong>九十歲（鮐背／卒壽）</strong>：德高望重，安享晚年。</li>
           </ul>
         </div>
-
-        <div class="p-4 rounded-xl border border-current/25">
-          <h3 class="font-black text-base mb-2">二、廣東話祝壽避雷貼士</h3>
-          <ul class="space-y-1 list-disc list-inside text-xs sm:text-sm opacity-90">
-            <li>避免提及「終老」、「最後」、「辛苦晒你捱咗咁多年」等較沉重嘅字眼。</li>
-            <li>送畀長輩切忌講「送鐘」，即使講笑都應避免出現與「終」同音嘅詞彙。</li>
-            <li>對上司或唔太熟嘅同事，減少過度誇張嘅身體評論（如「食極唔肥」留番畀朋友講）。</li>
-            <li>傳統祝壽詞多用雙數對聯或四字成語，氣派得體又唔會過時。</li>
+        <div class="p-4 rounded-xl bg-black/30 border-2 border-red-500/70">
+          <h3 class="font-black text-yellow-300 mb-2">廣東話賀壽避雷貼士</h3>
+          <ul class="space-y-1 list-disc list-inside text-xs sm:text-sm ys-muted">
+            <li>避免提及「終老」、「最後」、「捱咁多年」等沉重字眼。</li>
+            <li>切忌送鐘或講「送鐘」，避免與「終」同音帶來忌諱。</li>
+            <li>對上司或前輩保持得體禮貌，少開過度玩笑。</li>
+            <li>引用詩詞應核對朝代與作者，避免張冠李戴。</li>
           </ul>
         </div>
-
-        <div class="p-4 rounded-xl border border-current/25">
-          <h3 class="font-black text-base mb-2">三、點樣用呢個神器最方便？</h3>
-          <ul class="space-y-1 list-disc list-inside text-xs sm:text-sm opacity-90">
-            <li>先喺頁首填寫<strong>壽星稱呼、歲數、自己署名</strong>，全頁句子即刻自動替換。</li>
-            <li>喺詞庫撳<strong>「＋ 加入祝壽籃」</strong>，一次過執齊詩詞、歌詞同 Emoji，再一鍵開啟 WhatsApp 傳送。</li>
-            <li>想喺群組搶眼，用 <strong>PNG 祝壽圖生成器</strong> 整返張椰樹牌或蓮花圖直接下載。</li>
+        <div class="p-4 rounded-xl bg-black/30 border-2 border-cyan-400/70">
+          <h3 class="font-black text-yellow-300 mb-2">高清底圖部署貼士</h3>
+          <ul class="space-y-1 list-disc list-inside text-xs sm:text-sm ys-muted">
+            <li>將 3 張高對比無字底圖放入 GitHub <code>./assets/</code>：</li>
+            <li><code>dragon_phoenix.jpg</code>（龍鳳呈祥）</li>
+            <li><code>longevity_bun.jpg</code>（壽桃牌賀壽）</li>
+            <li><code>lotus_peace.jpg</code>（荷花圖平安）</li>
+            <li>未放圖時會自動啟用高飽和撞色 Canvas 後備版。</li>
           </ul>
         </div>
       </div>
 
-      <p class="text-xs opacity-70 pt-2">
-        私隱聲明：本工具所有個人化資料、祝壽籃清單及 PNG 圖片均於你的瀏覽器本機即時處理，不會上傳至任何伺服器。如使用 BYOK（自備 Key）AI 功能，你的 Gemini API Key 亦只會儲存在你的本機 <code>localStorage</code>。
+      <p class="text-xs ys-muted pt-2 border-t border-white/10">
+        私隱及免責聲明：本網站所有壽星稱呼、祝壽籃資料及 PNG 圖片均於你的裝置本機即時運算，不會上傳至任何伺服器。如啟用 BYOK AI 功能，你的 Gemini API Key 只儲存於本機瀏覽器。
       </p>
     </article>
   </section>
 
   <!-- 頁尾 -->
-  <footer class="w-full max-w-7xl mx-auto px-3 mt-6 text-center text-xs opacity-75 space-y-1">
-    <p>© 2026 香港人專屬 WhatsApp 祝壽神器｜祝全港壽星身心康泰・龍馬精神</p>
+  <footer class="max-w-7xl mx-auto px-4 mt-6 text-center text-xs ys-muted">
+    <p>© 2026 香港人專屬 WhatsApp 祝壽神器｜祝全港壽星龍馬精神、身心康泰</p>
   </footer>
 
-  <!-- BYOK Gemini API Key 設定 Modal -->
-  <div id="aiModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4">
-    <div class="panel-box rounded-2xl max-w-md w-full p-5 relative">
-      <button id="closeAiModalBtn" type="button" class="absolute top-3 right-3 text-xl font-black px-2 cursor-pointer" aria-label="關閉">×</button>
-      <h3 class="text-lg font-black mb-2">AI 進階設定（自備 Gemini API Key）</h3>
-      <p class="text-xs opacity-90 mb-3 leading-relaxed">
-        此網頁免費開放給大家使用，為免產生公用費用，AI 寫詩／度身訂造功能採用 <strong>BYOK (Bring Your Own Key)</strong> 模式。
-        <br /><br />
-        <span class="font-bold text-yellow-300 bg-black/60 px-1.5 py-0.5 rounded">🔒 安全聲明：你的 API Key 只會儲存在本機瀏覽器，不會傳送至任何第三方伺服器。</span>
+  <!-- PNG 圖片預覽 / 長按儲存 Modal（嚴禁放置任何廣告） -->
+  <div id="saveImageModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4">
+    <div class="bg-white text-stone-900 rounded-2xl max-w-md w-full p-5 relative text-center shadow-2xl border-4 border-yellow-400">
+      <button id="closeModalBtn" type="button" class="absolute top-3 right-3 text-2xl font-black text-stone-500 hover:text-stone-900 px-2 leading-none cursor-pointer" aria-label="關閉">×</button>
+      <h3 class="text-lg font-black text-red-900 mb-1">祝壽圖已準備好</h3>
+      <p class="text-xs text-stone-600 mb-3 leading-relaxed">
+        <strong>手機用戶請長按圖片儲存</strong>（或直接轉發 WhatsApp）；電腦用戶可右鍵另存圖片。
       </p>
-      <label for="apiKeyInput" class="block text-xs font-bold mb-1">貼上你的 Google Gemini API Key：</label>
-      <input id="apiKeyInput" type="password" placeholder="AIzaSy..." class="input-field w-full rounded-xl px-3 py-2 text-sm mb-2" />
-      <p class="text-[11px] opacity-80 mb-4">
-        未有 Key？你可以免費前往
-        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="underline font-bold">Google AI Studio</a>
-        申請一組免費 API Key。
-      </p>
-      <div class="flex flex-wrap gap-2 justify-end">
-        <button id="clearApiKeyBtn" type="button" class="btn-secondary px-3 py-2 rounded-xl text-xs cursor-pointer">清除 Key</button>
-        <button id="saveApiKeyBtn" type="button" class="btn-primary px-4 py-2 rounded-xl text-sm cursor-pointer">儲存至本機</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- PNG 圖片預覽 / 長按儲存 Modal（防 iframe 阻擋下載後備視窗） -->
-  <div id="saveImageModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4">
-    <div class="panel-box rounded-2xl max-w-md w-full p-4 sm:p-5 relative text-center">
-      <button id="closeSaveImageModalBtn" type="button" class="absolute top-3 right-3 text-2xl font-black px-2 leading-none cursor-pointer" aria-label="關閉">×</button>
-      <h3 class="text-lg font-black mb-2">祝壽圖已準備好！</h3>
-      <p class="text-xs opacity-90 mb-3 leading-relaxed">
-        手機用戶：<strong>長按圖片</strong>即可儲存至相片 / 轉發 WhatsApp；電腦用戶：可<strong>右鍵另存圖片</strong>（若瀏覽器未自動下載）。
-      </p>
-      <div class="w-full max-w-[340px] mx-auto aspect-square rounded-xl overflow-hidden border-2 border-yellow-400 bg-black mb-3 shadow-xl">
+      <div class="w-full max-w-[340px] mx-auto aspect-square rounded-xl overflow-hidden border-2 border-amber-500 bg-black mb-4 shadow-lg">
         <img id="savedPreviewImg" src="" alt="生成的祝壽圖預覽" class="w-full h-full object-contain block select-auto" />
       </div>
-      <div class="flex flex-wrap gap-2 justify-center">
-        <button id="modalDoneBtn" type="button" class="btn-primary px-5 py-2 rounded-xl text-sm cursor-pointer">關閉視窗</button>
-      </div>
+      <button id="modalDoneBtn" type="button" class="bg-red-700 hover:bg-red-800 text-white font-bold px-6 py-2.5 rounded-xl text-sm cursor-pointer transition">
+        關閉視窗
+      </button>
     </div>
   </div>
 
-  <!-- 輕量提示 Toast (取代 alert) -->
-  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 opacity-0 pointer-events-none translate-y-2 bg-black text-yellow-300 border-2 border-yellow-300 px-5 py-2.5 rounded-full text-sm font-black shadow-2xl">
+  <!-- Toast 輕量提示 -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 opacity-0 pointer-events-none translate-y-2 bg-black text-yellow-300 border-2 border-yellow-400 px-5 py-2.5 rounded-full text-sm font-black shadow-2xl whitespace-nowrap">
     已複製到剪貼簿！
   </div>
 
   <script>
     // =========================================================
-    // 1. 內建香港地道祝壽詞庫（繁體中文／廣東話）
+    // 1. 嚴選真確祝壽詞庫（無廣東歌改詞）
     // =========================================================
     const CATEGORIES = [
       { id: 'all', label: '全部' },
-      { id: 'elders', label: '長輩/父母' },
-      { id: 'friends', label: '平輩/好友' },
-      { id: 'boss', label: '上司/同事' },
-      { id: 'poetry', label: '詩詞歌賦' },
-      { id: 'lyrics', label: '流行歌詞' },
-      { id: 'seasonal', label: '時令祝賀' },
-      { id: 'emoji', label: 'Emoji 組合' },
+      { id: 'poetry', label: '真確古詩詞與對聯' },
+      { id: 'local', label: '香港地道／搞笑食字' },
+      { id: 'work', label: '職場得體祝福' },
+      { id: 'seasonal', label: '2026跨年時令' },
+      { id: 'emoji', label: 'Emoji 組合庫' }
     ];
 
     const GREETINGS_DATA = [
-      {
-        id: 'e1',
-        category: 'elders',
-        tag: '正統得體',
-        text: '敬祝 {name}{agePart}福如東海，壽比南山，身體健康，龍馬精神，日日飲茶開開心心，兒孫滿堂！',
-        note: '萬能大壽祝詞，家族 WhatsApp 群組最穩陣。'
-      },
-      {
-        id: 'e2',
-        category: 'elders',
-        tag: '椰樹牌誇張',
-        text: '【隆重恭賀】祝 {name}{agePart}正氣滿滿！食極唔肥！行得走得！越活越年輕！年年有今日，歲歲有今朝！',
-        note: '夠晒搶眼，長輩見到實笑到見牙唔見眼。'
-      },
-      {
-        id: 'e3',
-        category: 'elders',
-        tag: '打牌必備',
-        text: '祝 {name}{agePart}身心康泰、精神爽利、雀場長勝、場場自摸、糊牌糊到手軟！',
-        note: '送畀鍾意打麻雀嘅長輩最貼地。'
-      },
-      {
-        id: 'f1',
-        category: 'friends',
-        tag: '廣東話抵死',
-        text: '喂 {name}！生日快樂呀🎉 祝你{agePart}愈來愈靚仔/靚女，人工加多倍，老細唔搵你，放假唔落雨，食極唔肥，快啲請飲茶！',
-        note: '同班死黨傾偈最啱用。'
-      },
-      {
-        id: 'f2',
-        category: 'friends',
-        tag: '食字 Gag',
-        text: 'Happy Birthday to {name}！祝你日日「生」龍活虎，「日」日開心，「快」啲發達，「樂」在其中！{agePart}大晒！',
-        note: '輕輕鬆鬆搞下氣氛。'
-      },
-      {
-        id: 'f3',
-        category: 'friends',
-        tag: '旅遊願望',
-        text: '祝 {name} 生日快樂！新一年有晒咁多假去日本/歐洲旅行，酒店次次 Upgrade，買嘢免排隊，身體健康冇病冇痛！',
-        note: '香港人最實際嘅生日願望。'
-      },
-      {
-        id: 'b1',
-        category: 'boss',
-        tag: '職場得體',
-        text: '祝 {name} 生日快樂！感謝您一直以來嘅指導同提攜，祝您{agePart}身體健康，事業蒸蒸日上，繼續帶領團隊再創高峰！',
-        note: '公司大群組用，得體唔肉麻。'
-      },
-      {
-        id: 'b2',
-        category: 'boss',
-        tag: '同事輕鬆版',
-        text: '{name} 生日快樂！祝你日日準時收工、少啲開無謂會、身體健康、笑口常開！',
-        note: '送畀平輩同事最共鳴。'
-      },
+      // --- 真確古詩詞與傳統對聯 (6 條) ---
       {
         id: 'p1',
         category: 'poetry',
-        tag: '賀壽對聯',
-        text: '「花甲重開，外加三七歲月；古稀雙慶，更多一度春秋。」\n敬祝 {name}{agePart}松鶴延年，福壽綿長。',
-        note: '白話解：祝壽星歲月長青，越過越精神（適合 60～80 歲大壽）。'
+        tag: '古詩詞',
+        source: '先秦·《詩經·小雅·天保》',
+        text: '「如月之恆，如日之升，如南山之壽，不騫不崩。」\n敬祝 {name}{agePart}福壽綿長，安康如意。',
+        note: '白話解釋：祝願你的福氣同壽命似上弦月漸滿、太陽初升一樣越嚟越好，似南山一樣穩固長存。'
       },
       {
         id: 'p2',
         category: 'poetry',
-        tag: '經典祝福詩',
-        text: '「莫道桑榆晚，為霞尚滿天。」\n祝 {name}{agePart}晚年精彩、身心安泰、日日好心情！',
-        note: '白話解：唔好話年紀大咗，傍晚嘅晚霞一樣可以靚到爆！（出自劉禹錫）'
+        tag: '古詩詞',
+        source: '唐·李白《將進酒》',
+        text: '「人生得意須盡歡，莫使金樽空對月。」\n祝 {name}{agePart}日日開心自在，盡享人生好時光！',
+        note: '白話解釋：人生遇到開心得意嘅時候，應該盡情享受快樂，唔好辜負美好嘅日子。'
       },
       {
         id: 'p3',
         category: 'poetry',
-        tag: '四字賀詞',
-        text: '恭祝 {name}{agePart}：鬆柏長青、慈竹長春、精神矍鑠、頤養天年、闔府安康。',
-        note: '傳統書法卡片或利是封題字首選。'
+        tag: '古詩詞',
+        source: '宋·蘇軾《水調歌頭·丙辰中秋》',
+        text: '「但願人長久，千里共嬋娟。」\n敬祝 {name}{agePart}平安喜樂，健康長久。',
+        note: '白話解釋：只願彼此健康長久，即使相隔千里，都能共同欣賞同一片明月與美好。'
       },
       {
+        id: 'p4',
+        category: 'poetry',
+        tag: '古詩詞',
+        source: '唐·杜甫《曲江二首》',
+        text: '「人生七十古來稀。」\n敬祝 {name}{agePart}精神爽利，逍遙自在，福慧雙修。',
+        note: '白話解釋：人生能安康活到七十歲自古以來非常難得，特別適合古稀大壽或長輩祝賀。'
+      },
+      {
+        id: 'p5',
+        category: 'poetry',
+        tag: '傳統壽聯',
+        source: '傳統賀壽對聯',
+        text: '「福如東海長流水，壽比南山不老松。」\n恭祝 {name}{agePart}吉祥安康，笑口常開。',
+        note: '白話解釋：最經典嘅賀壽對聯，祝福氣似東海流水無窮無盡，壽命似南山松樹長青不老。'
+      },
+      {
+        id: 'p6',
+        category: 'poetry',
+        tag: '傳統壽聯',
+        source: '清·乾隆《千叟宴壽聯》典故（傳統壽聯）',
+        text: '「花甲重開，外加三七歲月；古稀雙慶，更多一度春秋。」\n敬祝 {name}{agePart}福壽雙全，德澤綿長。',
+        note: '白話解釋：花甲重開（120年）加三七（21）係 141 歲；古稀雙慶（140）加一度係 141 歲，極富巧思嘅傳統賀壽名聯。'
+      },
+
+      // --- 香港地道祝壽 / 搞笑食字 ---
+      {
         id: 'l1',
-        category: 'lyrics',
-        tag: '廣東歌經典',
-        text: '「你今日過得好嗎？祝你生日快樂，願你往後日子每天都咁快樂！」\n{name}，祝你{agePart}像廣東歌一樣越聽越有味！',
-        note: '靈感來源：經典廣東話生日祝福。'
+        category: 'local',
+        tag: '香港地道',
+        source: '',
+        text: '祝 {name}{agePart}身體健康、龍馬精神、行得走得、食極唔肥、打牌場場自摸、糊牌糊到手軟！',
+        note: '送畀長輩或鍾意打麻雀嘅朋友最貼地。'
       },
       {
         id: 'l2',
-        category: 'lyrics',
-        tag: '陳奕迅／溫馨感',
-        text: '「歲月留不住青春，卻留住了身邊最珍惜的人。」\n{name} 生日快樂！多謝你一直陪伴，願你{agePart}自在快樂。',
-        note: '適合送畀老友或家人。'
+        category: 'local',
+        tag: '搞笑食字',
+        source: '',
+        text: 'Happy Birthday {name}！祝你日日「生」龍活虎，「日」日開心，「快」啲發達，「樂」在其中！',
+        note: '經典四字拆字祝福，輕鬆搞氣氛。'
       },
       {
         id: 'l3',
-        category: 'lyrics',
-        tag: '熱血正能量',
-        text: '「只要有你，這世界永遠是晴天！」\n{name} 生日快樂！祝你{agePart}心想事成，繼續追夢！',
-        note: '青春感十足，配埋 WhatsApp 貼圖更好。'
+        category: 'local',
+        tag: '香港人願望',
+        source: '',
+        text: '喂 {name}！祝你{agePart}去旅行次次晴天，買嘢免排隊，排隊唔使等，身體健康冇病冇痛！',
+        note: '非常實用嘅現代生日願望，啱晒平輩好友。'
       },
+      {
+        id: 'l4',
+        category: 'local',
+        tag: '椰樹牌誇張',
+        source: '',
+        text: '【隆重恭賀】祝 {name}{agePart}正氣滿滿！精力充沛！越活越年輕！年年有今日，歲歲有今朝！',
+        note: '配埋椰樹牌風格長輩圖丟入群組最搶眼。'
+      },
+
+      // --- 職場得體祝福 ---
+      {
+        id: 'w1',
+        category: 'work',
+        tag: '職場得體',
+        source: '',
+        text: '祝 {name} 生日快樂！感謝您一直以來嘅指導與照顧，祝您{agePart}身體健康，事業蒸蒸日上，事事順景！',
+        note: '公司群組送畀上司、前輩或客戶，禮貌又穩陣。'
+      },
+      {
+        id: 'w2',
+        category: 'work',
+        tag: '同事輕鬆版',
+        source: '',
+        text: '{name} 生日快樂！祝你日日準時收工、少開無謂會、人工年年加、笑口常開！',
+        note: '送畀平輩同事最有共鳴。'
+      },
+
+      // --- 2026年底至2027跨年時令賀詞 ---
       {
         id: 's1',
         category: 'seasonal',
-        tag: '時令限定',
-        text: '【冬至跨年賀壽】天氣轉涼記得著多件衫！敬祝 {name}{agePart}冬日暖笠笠，迎向新一年繼續龍馬精神、好運連連！',
-        note: '會根據當前月份自動提示時令主題。'
+        tag: '2026跨年時令',
+        source: '',
+        text: '【2026 歲晚・跨年賀壽】天氣轉涼記得著多件衫！敬祝 {name}{agePart}冬日暖笠笠，迎向 2027 新一年繼續龍馬精神、好運連連！',
+        note: '特別為 2026 年 12 月底跨年期間生日嘅壽星而設。'
       },
       {
-        id: 'm1',
+        id: 's2',
+        category: 'seasonal',
+        tag: '迎向 2027',
+        source: '',
+        text: '歲晚迎新大日子！祝 {name}{agePart}將 2026 煩惱全部清零，2027 年身體健康、財源廣進、日日有好餸！',
+        note: '跨年期間一魚兩吃，賀壽兼拜定早年意頭。'
+      },
+
+      // --- Emoji 組合庫 ---
+      {
+        id: 'e1',
         category: 'emoji',
         tag: '長輩圖豪華串',
+        source: '',
         text: '🎉🎂🎊💐🍑🧧✨ 祝 {name}{agePart} 龍馬精神 ✨🧧🍑💐🎊🎂🎉',
-        note: '直接加喺開頭或結尾，即刻充滿慶典氣息。'
+        note: '放喺賀詞開頭或結尾，即刻充滿喜慶感。'
       },
       {
-        id: 'm2',
+        id: 'e2',
         category: 'emoji',
         tag: '財源滾滾串',
+        source: '',
         text: '💰💰💎🏆🍀📈 身體健康・橫財就手・日日好運 📈🍀🏆💎💰💰',
-        note: '啱晒過年或者朋友生日用。'
+        note: '跨年賀壽或送畀朋友都好啱用。'
       },
       {
-        id: 'm3',
+        id: 'e3',
         category: 'emoji',
         tag: '壽桃煙花串',
+        source: '',
         text: '🎇🎆🍑🥢🍜 壽比南山・福如東海・笑口常開 🍜🥢🍑🎆🎇',
-        note: '茶樓擺大壽專用 Emoji 組合。'
+        note: '酒樓擺大壽群組專用 Emoji 組合。'
       }
     ];
 
     // =========================================================
-    // 2. 狀態管理
+    // 2. 狀態管理與主題切換
     // =========================================================
     const state = {
-      theme: localStorage.getItem('hk_bday_theme') || 'coconut',
+      theme: 'coconut',
       activeCategory: 'all',
-      basket: JSON.parse(localStorage.getItem('hk_bday_basket') || '[]'),
-      joinMode: 'merge', // 'merge' | 'split'
+      basket: JSON.parse(localStorage.getItem('hk_bday_basket_v4') || '[]'),
+      joinMode: 'merge',
+      includeSourceInBasket: true,
       canvasStyle: 'coconut',
       apiKey: localStorage.getItem('hk_bday_gemini_key') || '',
-      lastAiText: ''
+      lastAiText: '',
+      customBgImage: null,
+      assetImages: {
+        dragon_phoenix: null,
+        longevity_bun: null,
+        lotus_peace: null
+      }
     };
 
-    // DOM 元素
+    const toggleThemeBtn = document.getElementById('toggleThemeBtn');
+    toggleThemeBtn.addEventListener('click', () => {
+      if (state.theme === 'coconut') {
+        state.theme = 'clean';
+        document.body.classList.remove('theme-coconut');
+        document.body.classList.add('theme-clean');
+        toggleThemeBtn.textContent = '切換椰樹牌撞色風';
+        showToast('已切換為斯文簡約風');
+      } else {
+        state.theme = 'coconut';
+        document.body.classList.remove('theme-clean');
+        document.body.classList.add('theme-coconut');
+        toggleThemeBtn.textContent = '切換斯文簡約風';
+        showToast('已切換回椰樹牌撞色風！');
+      }
+      renderCategories();
+    });
+
+    // DOM 引用
     const recipientInput = document.getElementById('recipientInput');
     const ageInput = document.getElementById('ageInput');
     const senderInput = document.getElementById('senderInput');
@@ -821,17 +812,42 @@
     const greetingList = document.getElementById('greetingList');
     const greetingCountBadge = document.getElementById('greetingCountBadge');
     const basketItemsEl = document.getElementById('basketItems');
-    const basketCountEl = document.getElementById('basketCount');
+    const basketCountBadge = document.getElementById('basketCountBadge');
+    const headerBasketCount = document.getElementById('headerBasketCount');
     const waPreviewText = document.getElementById('waPreviewText');
+    const globalSourceChk = document.getElementById('globalSourceChk');
+    const basketSourceChk = document.getElementById('basketSourceChk');
 
-    // Canvas 元素
+    // Canvas 引用
     const canvas = document.getElementById('greetingCanvas');
     const ctx = canvas.getContext('2d');
     const canvasTitleInput = document.getElementById('canvasTitleInput');
     const canvasBodyInput = document.getElementById('canvasBodyInput');
     const canvasFooterInput = document.getElementById('canvasFooterInput');
+    const bgLoadHint = document.getElementById('bgLoadHint');
 
-    // 輕量 Toast
+    // 預載 ./assets/ 下嘅 3 張高清底圖（有檔案就自動優先使用）
+    function preloadAssetBackgrounds() {
+      const mapping = {
+        dragon_phoenix: './assets/dragon_phoenix.jpg',
+        longevity_bun: './assets/longevity_bun.jpg',
+        lotus_peace: './assets/lotus_peace.jpg'
+      };
+      Object.entries(mapping).forEach(([key, path]) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => {
+          state.assetImages[key] = img;
+          if (state.canvasStyle === key) drawCanvas();
+        };
+        img.onerror = () => {
+          state.assetImages[key] = null;
+        };
+        img.src = path;
+      });
+    }
+
+    // Toast 提示
     let toastTimer = null;
     function showToast(msg) {
       const toast = document.getElementById('toast');
@@ -845,7 +861,7 @@
       }, 2200);
     }
 
-    // 複製文字至剪貼簿 (相容 iFrame)
+    // 複製至剪貼簿（相容 iFrame）
     function copyTextToClipboard(text) {
       try {
         const textarea = document.createElement('textarea');
@@ -857,18 +873,13 @@
         textarea.select();
         const ok = document.execCommand('copy');
         document.body.removeChild(textarea);
-        if (ok) {
-          showToast('已複製到剪貼簿！即刻貼去 WhatsApp 啦');
-        } else {
-          showToast('複製失敗，請手動選取複製');
-        }
-      } catch (err) {
+        showToast(ok ? '已複製到剪貼簿！即刻貼去 WhatsApp 啦' : '複製失敗，請手動選取複製');
+      } catch (e) {
         showToast('複製失敗，請手動選取複製');
       }
     }
 
-    // 替換個人化欄位
-    function formatText(template) {
+    function formatTemplate(template) {
       const name = (recipientInput.value || '壽星').trim();
       const age = (ageInput.value || '').trim();
       const agePart = age ? ` ${age} ` : ' ';
@@ -876,48 +887,27 @@
     }
 
     // =========================================================
-    // 3. 時令自動偵測
-    // =========================================================
-    function initSeasonalBadge() {
-      const now = new Date();
-      const m = now.getMonth() + 1;
-      const d = now.getDate();
-      let seasonMsg = `時令自動偵測：${m}月限定・祝壽好日子`;
-      if (m === 12 && d >= 20) seasonMsg = '時令自動偵測：冬至剛過・跨年迎新祝壽';
-      else if (m === 1 || m === 2) seasonMsg = '時令自動偵測：新春賀歲・龍馬精神';
-      else if (m >= 3 && m <= 5) seasonMsg = '時令自動偵測：春暖花開・生氣勃勃';
-      else if (m >= 6 && m <= 8) seasonMsg = '時令自動偵測：盛夏消暑・活力滿分';
-      else if (m === 9 || m === 10) seasonMsg = '時令自動偵測：秋高氣爽・花好月圓';
-      else if (m === 11 || (m === 12 && d < 20)) seasonMsg = '時令自動偵測：深秋初冬・暖心賀壽';
-
-      document.getElementById('seasonalBadge').textContent = seasonMsg;
-    }
-
-    // =========================================================
-    // 4. 主題切換（椰樹牌原汁 / 斯文簡約）
-    // =========================================================
-    function applyTheme(theme) {
-      state.theme = theme;
-      localStorage.setItem('hk_bday_theme', theme);
-      document.body.classList.remove('theme-coconut', 'theme-clean');
-      document.body.classList.add(theme === 'coconut' ? 'theme-coconut' : 'theme-clean');
-      document.getElementById('themeToggleLabel').textContent =
-        theme === 'coconut' ? '切換：斯文簡約' : '切換：椰樹原汁';
-    }
-
-    document.getElementById('themeToggleBtn').addEventListener('click', () => {
-      applyTheme(state.theme === 'coconut' ? 'clean' : 'coconut');
-    });
-
-    // =========================================================
-    // 5. 渲染分類標籤與祝壽詞庫（內嵌 AdSense 廣告位 #2）
+    // 3. 詞庫渲染
     // =========================================================
     function renderCategories() {
       categoryTabs.innerHTML = '';
       CATEGORIES.forEach(cat => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = `btn-tab px-3 py-1.5 rounded-xl text-xs sm:text-sm cursor-pointer transition ${state.activeCategory === cat.id ? 'active' : ''}`;
+        const isActive = state.activeCategory === cat.id;
+        if (state.theme === 'coconut') {
+          btn.className = `px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 transition cursor-pointer ${
+            isActive
+              ? 'bg-[#ff0000] text-[#ffff00] border-[#ffff00]'
+              : 'bg-black text-white border-[#00ffff] hover:border-[#ffff00]'
+          }`;
+        } else {
+          btn.className = `px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold border transition cursor-pointer ${
+            isActive
+              ? 'bg-red-700 text-white border-red-700 shadow-sm'
+              : 'bg-white text-stone-700 border-stone-300 hover:border-red-400'
+          }`;
+        }
         btn.textContent = cat.label;
         btn.addEventListener('click', () => {
           state.activeCategory = cat.id;
@@ -929,103 +919,105 @@
     }
 
     function renderGreetings() {
-      const list = state.activeCategory === 'all'
+      const items = state.activeCategory === 'all'
         ? GREETINGS_DATA
         : GREETINGS_DATA.filter(g => g.category === state.activeCategory);
 
-      greetingCountBadge.textContent = `共 ${list.length} 條`;
+      greetingCountBadge.textContent = `共 ${items.length} 條`;
       greetingList.innerHTML = '';
 
-      list.forEach((item, index) => {
-        const formatted = formatText(item.text);
+      items.forEach(item => {
+        const formatted = formatTemplate(item.text);
         const card = document.createElement('div');
-        card.className = 'card-item rounded-xl p-3.5 transition';
+        card.className = 'ys-item-card rounded-xl p-3.5 transition';
 
-        const headerRow = document.createElement('div');
-        headerRow.className = 'flex items-center justify-between gap-2 mb-2';
+        const top = document.createElement('div');
+        top.className = 'flex flex-wrap items-center justify-between gap-2 mb-2';
         const tag = document.createElement('span');
-        tag.className = 'text-[11px] font-black px-2 py-0.5 rounded-full bg-yellow-400 text-black';
+        tag.className = 'ys-tag text-[11px] font-black px-2 py-0.5 rounded-full';
         tag.textContent = item.tag;
-        headerRow.appendChild(tag);
+        top.appendChild(tag);
 
-        const content = document.createElement('p');
-        content.className = 'text-sm sm:text-base font-bold whitespace-pre-wrap leading-relaxed mb-1.5';
-        content.textContent = formatted;
+        if (item.source) {
+          const src = document.createElement('span');
+          src.className = 'text-[11px] font-bold text-cyan-300 bg-black/50 border border-cyan-400/60 px-2 py-0.5 rounded-full';
+          src.textContent = `出處：${item.source}`;
+          top.appendChild(src);
+        }
+
+        const body = document.createElement('p');
+        body.className = 'text-sm sm:text-base font-bold whitespace-pre-wrap leading-relaxed mb-1.5';
+        body.textContent = formatted;
 
         const note = document.createElement('p');
-        note.className = 'text-xs opacity-75 mb-3';
+        note.className = 'text-xs ys-muted mb-3';
         note.textContent = item.note;
 
-        const btnRow = document.createElement('div');
-        btnRow.className = 'flex flex-wrap gap-2';
+        const actions = document.createElement('div');
+        actions.className = 'flex flex-wrap gap-2';
 
         const addBtn = document.createElement('button');
         addBtn.type = 'button';
-        addBtn.className = 'btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer';
-        addBtn.textContent = '＋ 加入祝壽籃';
+        addBtn.className = 'ys-btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer';
+        addBtn.textContent = '加入祝壽籃';
         addBtn.addEventListener('click', () => {
-          addToBasket(formatted);
+          const keepSrc = globalSourceChk.checked && item.source ? item.source : '';
+          addToBasket(formatted, keepSrc);
         });
 
-        const canvasBtn = document.createElement('button');
-        canvasBtn.type = 'button';
-        canvasBtn.className = 'btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer';
-        canvasBtn.textContent = '套用到整圖';
-        canvasBtn.addEventListener('click', () => {
+        const toCanvasBtn = document.createElement('button');
+        toCanvasBtn.type = 'button';
+        toCanvasBtn.className = 'bg-amber-500 hover:bg-amber-400 text-black font-black px-3 py-1.5 rounded-lg text-xs cursor-pointer';
+        toCanvasBtn.textContent = '套用到長輩圖';
+        toCanvasBtn.addEventListener('click', () => {
           canvasBodyInput.value = formatted;
           drawCanvas();
-          document.getElementById('pngGeneratorSection').scrollIntoView({ behavior: 'smooth' });
+          document.getElementById('pngSection').scrollIntoView({ behavior: 'smooth' });
           showToast('已套用到 PNG 祝壽圖生成器！');
         });
 
         const copyBtn = document.createElement('button');
         copyBtn.type = 'button';
-        copyBtn.className = 'btn-primary px-3 py-1.5 rounded-lg text-xs cursor-pointer';
-        copyBtn.textContent = '一鍵複製';
-        copyBtn.addEventListener('click', () => copyTextToClipboard(formatted));
+        copyBtn.className = 'ys-btn-primary px-3 py-1.5 rounded-lg text-xs cursor-pointer';
+        copyBtn.textContent = '複製';
+        copyBtn.addEventListener('click', () => {
+          const withSrc = globalSourceChk.checked && item.source
+            ? `${formatted}\n（出處：${item.source}）`
+            : formatted;
+          copyTextToClipboard(withSrc);
+        });
 
-        btnRow.appendChild(addBtn);
-        btnRow.appendChild(canvasBtn);
-        btnRow.appendChild(copyBtn);
+        actions.appendChild(addBtn);
+        actions.appendChild(toCanvasBtn);
+        actions.appendChild(copyBtn);
 
-        card.appendChild(headerRow);
-        card.appendChild(content);
+        card.appendChild(top);
+        card.appendChild(body);
         card.appendChild(note);
-        card.appendChild(btnRow);
+        card.appendChild(actions);
         greetingList.appendChild(card);
-
-        // 在第 4 條卡片之後插入 Google AdSense In-Feed 廣告位 #2
-        if (index === 3) {
-          const adDiv = document.createElement('div');
-          adDiv.className = 'ad-slot rounded-xl p-3 text-center my-3';
-          adDiv.innerHTML = `
-            <span class="block text-xs font-bold uppercase tracking-wider opacity-90">Google AdSense 廣告位 #2（詞庫內嵌 Native / In-Feed 廣告）</span>
-            <span class="block text-[11px] opacity-75 mt-0.5">同卡片大小相若，瀏覽賀詞時自然曝光</span>
-          `;
-          greetingList.appendChild(adDiv);
-        }
       });
     }
 
-    // 隨機抽籤
     document.getElementById('randomLuckyBtn').addEventListener('click', () => {
       const pick = GREETINGS_DATA[Math.floor(Math.random() * GREETINGS_DATA.length)];
-      const formatted = formatText(pick.text);
-      addToBasket(formatted);
+      const formatted = formatTemplate(pick.text);
+      const keepSrc = globalSourceChk.checked && pick.source ? pick.source : '';
+      addToBasket(formatted, keepSrc);
       canvasBodyInput.value = formatted;
       drawCanvas();
-      showToast(`抽中「${pick.tag}」賀詞！已自動加入祝壽籃及整圖`);
+      showToast(`抽中「${pick.tag}」賀詞！`);
     });
 
     // =========================================================
-    // 6. 祝壽剪貼簿 / 組裝台邏輯
+    // 4. 祝壽籃邏輯
     // =========================================================
     function saveBasket() {
-      localStorage.setItem('hk_bday_basket', JSON.stringify(state.basket));
+      localStorage.setItem('hk_bday_basket_v4', JSON.stringify(state.basket));
     }
 
-    function addToBasket(text) {
-      state.basket.push(text);
+    function addToBasket(text, source = '') {
+      state.basket.push({ text, source });
       saveBasket();
       renderBasket();
       showToast('已加入祝壽籃！');
@@ -1037,44 +1029,59 @@
       const sender = (senderInput.value || '').trim();
 
       if (state.basket.length === 0) {
-        return `敬祝 ${name}${age ? ' ' + age : ''} 身體健康、龍馬精神！🎉${sender ? '\n\n' + sender + ' 敬賀' : ''}`;
+        return `敬祝 ${name}${age ? ' ' + age : ''} 身體健康、龍馬精神！${sender ? '\n\n' + sender + ' 敬賀' : ''}`;
       }
 
-      const separator = state.joinMode === 'merge' ? '\n' : '\n\n';
-      const body = state.basket.join(separator);
+      const sep = state.joinMode === 'merge' ? '\n' : '\n\n';
+      const body = state.basket.map(item => {
+        const line = typeof item === 'string' ? item : item.text;
+        const src = typeof item === 'object' && item.source ? item.source : '';
+        return (state.includeSourceInBasket && src) ? `${line}\n（出處：${src}）` : line;
+      }).join(sep);
+
       return sender ? `${body}\n\n${sender} 敬賀` : body;
     }
 
     function renderBasket() {
-      basketCountEl.textContent = state.basket.length;
+      const count = state.basket.length;
+      basketCountBadge.textContent = count;
+      headerBasketCount.textContent = count;
       basketItemsEl.innerHTML = '';
 
-      if (state.basket.length === 0) {
+      if (count === 0) {
         basketItemsEl.innerHTML = `
-          <div class="text-xs opacity-75 text-center py-6 border-2 border-dashed border-current rounded-xl">
-            祝壽籃仲係空嘅！喺左邊撳「＋ 加入祝壽籃」就可以一次過執齊晒再 Send。
+          <div class="text-xs ys-muted text-center py-6 border-2 border-dashed border-yellow-400/50 rounded-xl bg-black/30">
+            祝壽籃暫時未有內容。喺左邊撳「加入祝壽籃」就可以自由排序同一次過複製。
           </div>`;
       } else {
-        state.basket.forEach((text, idx) => {
+        state.basket.forEach((item, idx) => {
+          const entry = typeof item === 'string' ? { text: item, source: '' } : item;
           const row = document.createElement('div');
-          row.className = 'p-2 rounded-xl border border-current/30 bg-black/15 flex flex-col gap-1.5';
+          row.className = 'p-2.5 rounded-xl border-2 border-yellow-400/60 bg-black/40 flex flex-col gap-1.5';
 
           const ta = document.createElement('textarea');
           ta.rows = 2;
-          ta.value = text;
-          ta.className = 'input-field w-full rounded-lg px-2 py-1 text-xs focus:outline-none';
+          ta.value = entry.text;
+          ta.className = 'ys-input w-full rounded-lg px-2.5 py-1.5 text-xs focus:outline-none';
           ta.addEventListener('input', (e) => {
-            state.basket[idx] = e.target.value;
+            state.basket[idx] = { text: e.target.value, source: entry.source };
             saveBasket();
             waPreviewText.textContent = getAssembledMessage();
           });
 
-          const controls = document.createElement('div');
-          controls.className = 'flex items-center justify-end gap-1.5 text-[11px]';
+          const bar = document.createElement('div');
+          bar.className = 'flex items-center justify-between gap-2 text-[11px]';
+
+          const srcText = document.createElement('span');
+          srcText.className = 'ys-muted truncate max-w-[150px]';
+          srcText.textContent = entry.source ? `出處：${entry.source}` : '';
+
+          const btns = document.createElement('div');
+          btns.className = 'flex items-center gap-1';
 
           const upBtn = document.createElement('button');
           upBtn.type = 'button';
-          upBtn.className = 'btn-secondary px-2 py-0.5 rounded cursor-pointer';
+          upBtn.className = 'px-2 py-0.5 rounded bg-yellow-400 text-black font-bold cursor-pointer disabled:opacity-40';
           upBtn.textContent = '上移';
           upBtn.disabled = idx === 0;
           upBtn.addEventListener('click', () => {
@@ -1086,11 +1093,11 @@
 
           const downBtn = document.createElement('button');
           downBtn.type = 'button';
-          downBtn.className = 'btn-secondary px-2 py-0.5 rounded cursor-pointer';
+          downBtn.className = 'px-2 py-0.5 rounded bg-yellow-400 text-black font-bold cursor-pointer disabled:opacity-40';
           downBtn.textContent = '下移';
-          downBtn.disabled = idx === state.basket.length - 1;
+          downBtn.disabled = idx === count - 1;
           downBtn.addEventListener('click', () => {
-            if (idx === state.basket.length - 1) return;
+            if (idx === count - 1) return;
             [state.basket[idx + 1], state.basket[idx]] = [state.basket[idx], state.basket[idx + 1]];
             saveBasket();
             renderBasket();
@@ -1098,7 +1105,7 @@
 
           const delBtn = document.createElement('button');
           delBtn.type = 'button';
-          delBtn.className = 'bg-red-600 text-white px-2 py-0.5 rounded font-bold cursor-pointer';
+          delBtn.className = 'px-2 py-0.5 rounded bg-red-600 hover:bg-red-700 text-white font-bold cursor-pointer';
           delBtn.textContent = '刪除';
           delBtn.addEventListener('click', () => {
             state.basket.splice(idx, 1);
@@ -1106,30 +1113,36 @@
             renderBasket();
           });
 
-          controls.appendChild(upBtn);
-          controls.appendChild(downBtn);
-          controls.appendChild(delBtn);
+          btns.appendChild(upBtn);
+          btns.appendChild(downBtn);
+          btns.appendChild(delBtn);
 
+          bar.appendChild(srcText);
+          bar.appendChild(btns);
           row.appendChild(ta);
-          row.appendChild(controls);
+          row.appendChild(bar);
           basketItemsEl.appendChild(row);
         });
       }
-
       waPreviewText.textContent = getAssembledMessage();
     }
 
     document.getElementById('modeMergeBtn').addEventListener('click', (e) => {
       state.joinMode = 'merge';
-      e.target.classList.add('active');
-      document.getElementById('modeSplitBtn').classList.remove('active');
+      e.target.className = 'px-2.5 py-1 rounded-lg border-2 bg-[#ff0000] text-[#ffff00] border-[#ffff00] cursor-pointer';
+      document.getElementById('modeSplitBtn').className = 'px-2.5 py-1 rounded-lg border-2 bg-black text-white border-white/50 cursor-pointer';
       waPreviewText.textContent = getAssembledMessage();
     });
 
     document.getElementById('modeSplitBtn').addEventListener('click', (e) => {
       state.joinMode = 'split';
-      e.target.classList.add('active');
-      document.getElementById('modeMergeBtn').classList.remove('active');
+      e.target.className = 'px-2.5 py-1 rounded-lg border-2 bg-[#ff0000] text-[#ffff00] border-[#ffff00] cursor-pointer';
+      document.getElementById('modeMergeBtn').className = 'px-2.5 py-1 rounded-lg border-2 bg-black text-white border-white/50 cursor-pointer';
+      waPreviewText.textContent = getAssembledMessage();
+    });
+
+    basketSourceChk.addEventListener('change', (e) => {
+      state.includeSourceInBasket = e.target.checked;
       waPreviewText.textContent = getAssembledMessage();
     });
 
@@ -1149,26 +1162,42 @@
       window.open(`https://wa.me/?text=${msg}`, '_blank', 'noopener,noreferrer');
     });
 
+    document.getElementById('syncBasketToCanvasBtn').addEventListener('click', () => {
+      canvasBodyInput.value = getAssembledMessage();
+      drawCanvas();
+      document.getElementById('pngSection').scrollIntoView({ behavior: 'smooth' });
+      showToast('已將祝壽籃同步到 PNG 長輩圖！');
+    });
+
     // =========================================================
-    // 7. HTML5 Canvas PNG 祝壽圖生成器（6 大經典款式）
+    // 5. 800×800 Canvas PNG 祝壽圖生成器（固定 4 大高對比風格）
     // =========================================================
-    function wrapTextLines(context, text, maxWidth) {
+    function wrapLines(context, text, maxWidth) {
       const paragraphs = text.split('\n');
       const lines = [];
       paragraphs.forEach(p => {
-        let current = '';
+        let cur = '';
         for (let i = 0; i < p.length; i++) {
-          const testLine = current + p[i];
-          if (context.measureText(testLine).width > maxWidth && current.length > 0) {
-            lines.push(current);
-            current = p[i];
+          const test = cur + p[i];
+          if (context.measureText(test).width > maxWidth && cur.length > 0) {
+            lines.push(cur);
+            cur = p[i];
           } else {
-            current = testLine;
+            cur = test;
           }
         }
-        if (current) lines.push(current);
+        if (cur) lines.push(cur);
       });
       return lines;
+    }
+
+    function drawCoverImage(img, W, H) {
+      const ratio = Math.max(W / img.width, H / img.height);
+      const nw = img.width * ratio;
+      const nh = img.height * ratio;
+      const nx = (W - nw) / 2;
+      const ny = (H - nh) / 2;
+      ctx.drawImage(img, nx, ny, nw, nh);
     }
 
     function drawCanvas() {
@@ -1177,333 +1206,345 @@
       const name = (recipientInput.value || '陳太').trim();
       const age = (ageInput.value || '').trim();
       const sender = (senderInput.value || '').trim();
-      const title = (canvasTitleInput.value || '隆重恭賀').trim();
+      const title = (canvasTitleInput.value || '隆重恭賀・龍馬精神').trim();
       const body = (canvasBodyInput.value || '').trim();
       const footer = (canvasFooterInput.value || '').trim();
+      const style = state.canvasStyle;
 
       ctx.clearRect(0, 0, W, H);
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
 
-      const s = state.canvasStyle;
+      const activeCustomImg = state.customBgImage;
+      const assetImg = state.assetImages[style];
 
-      if (s === 'coconut') {
-        // 1. 椰樹牌原汁風：黑底 + 紅黃藍粗框 + 密集大字
+      if (activeCustomImg) {
+        drawCoverImage(activeCustomImg, W, H);
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.22)';
+        ctx.fillRect(0, 0, W, H);
+        bgLoadHint.textContent = '目前顯示：你上傳的自訂高清底圖';
+      } else if (style === 'coconut') {
+        // 風格 1：椰樹牌椰子汁風格（黑底撞高飽和黃紅藍）
         ctx.fillStyle = '#000000';
         ctx.fillRect(0, 0, W, H);
 
-        // 三層撞色外框
-        ctx.lineWidth = 28;
         ctx.strokeStyle = '#ff0000';
-        ctx.strokeRect(14, 14, W - 28, H - 28);
-        ctx.lineWidth = 14;
+        ctx.lineWidth = 26;
+        ctx.strokeRect(13, 13, W - 26, H - 26);
         ctx.strokeStyle = '#ffff00';
-        ctx.strokeRect(36, 36, W - 72, H - 72);
-        ctx.lineWidth = 6;
-        ctx.strokeStyle = '#0000ff';
-        ctx.strokeRect(50, 50, W - 100, H - 100);
-
-        // 頂部紅底大標
-        ctx.fillStyle = '#ff0000';
-        ctx.fillRect(66, 68, W - 132, 92);
-        ctx.font = '900 52px "Noto Sans TC", sans-serif';
         ctx.lineWidth = 10;
-        ctx.strokeStyle = '#000000';
-        ctx.strokeText(title, W / 2, 116);
+        ctx.strokeRect(34, 34, W - 68, H - 68);
+        ctx.strokeStyle = '#0044ff';
+        ctx.lineWidth = 8;
+        ctx.strokeRect(48, 48, W - 96, H - 96);
+
+        ctx.fillStyle = '#ff0000';
+        ctx.fillRect(64, 68, W - 128, 92);
+        ctx.strokeStyle = '#ffff00';
+        ctx.lineWidth = 5;
+        ctx.strokeRect(64, 68, W - 128, 92);
+        ctx.font = '900 48px "Noto Sans TC", sans-serif';
         ctx.fillStyle = '#ffff00';
         ctx.fillText(title, W / 2, 116);
 
-        // 壽星名＋歲數 (藍底強調)
         ctx.fillStyle = '#0000ff';
-        ctx.fillRect(66, 178, W - 132, 118);
+        ctx.fillRect(82, 184, W - 164, 112);
         ctx.strokeStyle = '#00ffff';
         ctx.lineWidth = 5;
-        ctx.strokeRect(66, 178, W - 132, 118);
-
+        ctx.strokeRect(82, 184, W - 164, 112);
         ctx.font = '900 66px "Noto Sans TC", sans-serif';
-        const nameLine = age ? `祝 ${name} ${age}` : `祝 ${name}`;
+        const nm = age ? `${name}・${age}` : name;
         ctx.lineWidth = 10;
         ctx.strokeStyle = '#ff0000';
-        ctx.strokeText(nameLine, W / 2, 238);
-        ctx.fillStyle = '#ffffff';
-        ctx.fillText(nameLine, W / 2, 238);
+        ctx.strokeText(nm, W / 2, 242);
+        ctx.fillStyle = '#ffff00';
+        ctx.fillText(nm, W / 2, 242);
 
-        // 中間主賀詞
-        ctx.font = '900 44px "Noto Sans TC", sans-serif';
-        const lines = wrapTextLines(ctx, body, W - 160).slice(0, 5);
-        const startY = 420 - ((lines.length - 1) * 58) / 2;
+        ctx.font = '900 42px "Noto Sans TC", sans-serif';
+        const lines = wrapLines(ctx, body, W - 140).slice(0, 5);
+        const startY = 445 - ((lines.length - 1) * 58) / 2;
         lines.forEach((line, i) => {
           const y = startY + i * 58;
           ctx.lineWidth = 9;
-          ctx.strokeStyle = '#0000ff';
-          ctx.strokeText(line, W / 2, y);
-          ctx.fillStyle = i % 2 === 0 ? '#ffff00' : '#00ff00';
-          ctx.fillText(line, W / 2, y);
-        });
-
-        // 署名
-        if (sender) {
-          ctx.font = '900 34px "Noto Sans TC", sans-serif';
-          ctx.fillStyle = '#ff00ff';
-          ctx.fillText(`— ${sender} 敬賀 —`, W / 2, 622);
-        }
-
-        // 底部黃底賣點條
-        ctx.fillStyle = '#ffff00';
-        ctx.fillRect(66, 656, W - 132, 74);
-        ctx.font = '900 32px "Noto Sans TC", sans-serif';
-        ctx.fillStyle = '#ff0000';
-        ctx.fillText(footer, W / 2, 694);
-
-      } else if (s === 'lotus') {
-        // 2. 經典蓮花佛光風：粉金漸層 + 向量蓮花瓣 + 彩虹字
-        const grad = ctx.createRadialGradient(W / 2, 260, 40, W / 2, H / 2, 540);
-        grad.addColorStop(0, '#fff7ad');
-        grad.addColorStop(0.45, '#ff9a9e');
-        grad.addColorStop(1, '#c44569');
-        ctx.fillStyle = grad;
-        ctx.fillRect(0, 0, W, H);
-
-        // 繪製底部向量蓮花
-        for (let i = -3; i <= 3; i++) {
-          ctx.save();
-          ctx.translate(W / 2, 770);
-          ctx.rotate(i * 0.28);
-          ctx.beginPath();
-          ctx.moveTo(0, 0);
-          ctx.quadraticCurveTo(-75, -130, 0, -240);
-          ctx.quadraticCurveTo(75, -130, 0, 0);
-          ctx.fillStyle = i % 2 === 0 ? 'rgba(255,192,203,0.85)' : 'rgba(255,105,180,0.75)';
-          ctx.fill();
-          ctx.strokeStyle = '#ffffff';
-          ctx.lineWidth = 3;
-          ctx.stroke();
-          ctx.restore();
-        }
-
-        ctx.strokeStyle = '#ffd700';
-        ctx.lineWidth = 10;
-        ctx.strokeRect(24, 24, W - 48, H - 48);
-
-        // 標題
-        ctx.font = '900 46px "Noto Serif TC", serif';
-        ctx.lineWidth = 8;
-        ctx.strokeStyle = '#8b0000';
-        ctx.strokeText(title, W / 2, 110);
-        ctx.fillStyle = '#fff59d';
-        ctx.fillText(title, W / 2, 110);
-
-        // 壽星名
-        const rainbow = ctx.createLinearGradient(150, 0, 650, 0);
-        rainbow.addColorStop(0, '#ff1744');
-        rainbow.addColorStop(0.5, '#ffea00');
-        rainbow.addColorStop(1, '#00e676');
-        ctx.font = '900 64px "Noto Serif TC", serif';
-        const nameLine = age ? `${name}・${age}` : name;
-        ctx.lineWidth = 10;
-        ctx.strokeStyle = '#000000';
-        ctx.strokeText(nameLine, W / 2, 225);
-        ctx.fillStyle = rainbow;
-        ctx.fillText(nameLine, W / 2, 225);
-
-        // 主文
-        ctx.font = '900 40px "Noto Serif TC", serif';
-        const lines = wrapTextLines(ctx, body, W - 150).slice(0, 5);
-        const startY = 395 - ((lines.length - 1) * 56) / 2;
-        lines.forEach((line, i) => {
-          const y = startY + i * 56;
-          ctx.lineWidth = 8;
-          ctx.strokeStyle = '#4a0028';
+          ctx.strokeStyle = '#ff0000';
           ctx.strokeText(line, W / 2, y);
           ctx.fillStyle = '#ffffff';
           ctx.fillText(line, W / 2, y);
         });
 
         if (sender) {
-          ctx.font = '700 32px "Noto Serif TC", serif';
-          ctx.fillStyle = '#fff59d';
-          ctx.strokeStyle = '#4a0028';
+          ctx.font = '900 32px "Noto Sans TC", sans-serif';
+          ctx.fillStyle = '#00ff00';
+          ctx.fillText(`${sender} 敬賀`, W / 2, 626);
+        }
+
+        ctx.fillStyle = '#ffff00';
+        ctx.fillRect(64, 668, W - 128, 68);
+        ctx.font = '900 30px "Noto Sans TC", sans-serif';
+        ctx.fillStyle = '#ff0000';
+        ctx.fillText(footer, W / 2, 704);
+
+        bgLoadHint.textContent = '目前顯示：1. 椰樹牌椰子汁風格（原汁高飽和撞色版）';
+        return;
+      } else if (style === 'dragon_phoenix') {
+        if (assetImg) {
+          drawCoverImage(assetImg, W, H);
+          bgLoadHint.textContent = '目前顯示：2. 龍鳳呈祥金碧輝煌（./assets/dragon_phoenix.jpg 高清底圖）';
+        } else {
+          const g = ctx.createRadialGradient(W / 2, H / 2, 40, W / 2, H / 2, 540);
+          g.addColorStop(0, '#ff1a1a');
+          g.addColorStop(0.55, '#b80000');
+          g.addColorStop(1, '#4a0000');
+          ctx.fillStyle = g;
+          ctx.fillRect(0, 0, W, H);
+
+          ctx.save();
+          ctx.translate(W / 2, H / 2);
+          for (let i = 0; i < 24; i++) {
+            ctx.rotate(Math.PI / 12);
+            ctx.fillStyle = i % 2 === 0 ? 'rgba(255, 215, 0, 0.14)' : 'rgba(255, 100, 0, 0.06)';
+            ctx.beginPath();
+            ctx.moveTo(0, 0);
+            ctx.lineTo(-28, -560);
+            ctx.lineTo(28, -560);
+            ctx.closePath();
+            ctx.fill();
+          }
+          ctx.restore();
+
+          ctx.strokeStyle = '#ff00aa';
+          ctx.lineWidth = 14;
+          ctx.strokeRect(18, 18, W - 36, H - 36);
+          ctx.strokeStyle = '#ffd700';
+          ctx.lineWidth = 10;
+          ctx.strokeRect(36, 36, W - 72, H - 72);
+          ctx.strokeStyle = '#00ffff';
+          ctx.lineWidth = 4;
+          ctx.strokeRect(52, 52, W - 104, H - 104);
+
+          ctx.font = '900 420px "Noto Serif TC", Georgia, serif';
+          ctx.fillStyle = 'rgba(255, 215, 0, 0.16)';
+          ctx.fillText('壽', W / 2, H / 2 + 10);
+
+          bgLoadHint.textContent = '目前顯示：2. 龍鳳呈祥金碧輝煌（高飽和長輩圖後備版；可上傳底圖或放入 ./assets/dragon_phoenix.jpg）';
+        }
+      } else if (style === 'longevity_bun') {
+        if (assetImg) {
+          drawCoverImage(assetImg, W, H);
+          bgLoadHint.textContent = '目前顯示：3. 壽桃牌賀壽（./assets/longevity_bun.jpg 高清底圖）';
+        } else {
+          const g = ctx.createRadialGradient(W / 2, 260, 40, W / 2, H / 2, 540);
+          g.addColorStop(0, '#ffea00');
+          g.addColorStop(0.28, '#ff1a75');
+          g.addColorStop(0.75, '#e6005c');
+          g.addColorStop(1, '#990033');
+          ctx.fillStyle = g;
+          ctx.fillRect(0, 0, W, H);
+
+          ctx.save();
+          ctx.translate(W / 2, 260);
+          for (let i = 0; i < 20; i++) {
+            ctx.rotate(Math.PI / 10);
+            ctx.fillStyle = 'rgba(255, 255, 100, 0.14)';
+            ctx.beginPath();
+            ctx.moveTo(0, 0);
+            ctx.lineTo(-22, -560);
+            ctx.lineTo(22, -560);
+            ctx.closePath();
+            ctx.fill();
+          }
+          ctx.restore();
+
+          ctx.strokeStyle = '#ffe600';
+          ctx.lineWidth = 16;
+          ctx.strokeRect(20, 20, W - 40, H - 40);
+          ctx.strokeStyle = '#00e5ff';
           ctx.lineWidth = 6;
-          ctx.strokeText(`${sender} 敬賀`, W / 2, 575);
-          ctx.fillText(`${sender} 敬賀`, W / 2, 575);
+          ctx.strokeRect(40, 40, W - 80, H - 80);
+
+          const drawBun = (bx, by, sc) => {
+            ctx.save();
+            ctx.translate(bx, by);
+            ctx.scale(sc, sc);
+            const bg = ctx.createRadialGradient(0, -18, 10, 0, 10, 68);
+            bg.addColorStop(0, '#ff0066');
+            bg.addColorStop(0.45, '#ff99cc');
+            bg.addColorStop(1, '#fff8f0');
+            ctx.fillStyle = bg;
+            ctx.beginPath();
+            ctx.moveTo(0, -64);
+            ctx.bezierCurveTo(60, -26, 70, 32, 0, 42);
+            ctx.bezierCurveTo(-70, 32, -60, -26, 0, -64);
+            ctx.closePath();
+            ctx.fill();
+            ctx.lineWidth = 4;
+            ctx.strokeStyle = '#ffd700';
+            ctx.stroke();
+            ctx.fillStyle = '#00c853';
+            ctx.beginPath();
+            ctx.ellipse(-28, 36, 22, 10, -0.35, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.beginPath();
+            ctx.ellipse(28, 36, 22, 10, 0.35, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          };
+          drawBun(W / 2 - 140, 650, 0.85);
+          drawBun(W / 2 + 140, 650, 0.85);
+          drawBun(W / 2, 638, 1.0);
+
+          bgLoadHint.textContent = '目前顯示：3. 壽桃牌賀壽（螢光桃紅長輩圖後備版；可上傳底圖或放入 ./assets/longevity_bun.jpg）';
         }
+      } else if (style === 'lotus_peace') {
+        if (assetImg) {
+          drawCoverImage(assetImg, W, H);
+          bgLoadHint.textContent = '目前顯示：4. 荷花圖平安（./assets/lotus_peace.jpg 高清底圖）';
+        } else {
+          const g = ctx.createLinearGradient(0, 0, 0, H);
+          g.addColorStop(0, '#ffea00');
+          g.addColorStop(0.45, '#ff8c00');
+          g.addColorStop(0.72, '#00bfff');
+          g.addColorStop(1, '#006666');
+          ctx.fillStyle = g;
+          ctx.fillRect(0, 0, W, H);
 
-      } else if (s === 'teahouse') {
-        // 3. 懷舊茶樓紅金大壽
-        ctx.fillStyle = '#7b0000';
-        ctx.fillRect(0, 0, W, H);
+          const sun = ctx.createRadialGradient(W - 100, 100, 20, W - 100, 100, 320);
+          sun.addColorStop(0, 'rgba(255,255,220,0.95)');
+          sun.addColorStop(0.4, 'rgba(255,215,0,0.45)');
+          sun.addColorStop(1, 'rgba(255,215,0,0)');
+          ctx.fillStyle = sun;
+          ctx.fillRect(0, 0, W, H);
 
-        // 巨大暗紋「壽」
-        ctx.font = '900 460px "Noto Serif TC", serif';
-        ctx.fillStyle = 'rgba(212, 175, 55, 0.14)';
-        ctx.fillText('壽', W / 2, H / 2 + 20);
+          ctx.strokeStyle = '#ffd700';
+          ctx.lineWidth = 14;
+          ctx.strokeRect(20, 20, W - 40, H - 40);
 
-        // 金色雙邊框
-        ctx.strokeStyle = '#d4af37';
-        ctx.lineWidth = 14;
-        ctx.strokeRect(28, 28, W - 56, H - 56);
-        ctx.lineWidth = 4;
-        ctx.strokeRect(50, 50, W - 100, H - 100);
+          const drawLotus = (lx, ly, sc) => {
+            ctx.save();
+            ctx.translate(lx, ly);
+            ctx.scale(sc, sc);
+            for (let i = -3; i <= 3; i++) {
+              ctx.save();
+              ctx.rotate(i * 0.3);
+              ctx.beginPath();
+              ctx.ellipse(0, -40, 28, 72, 0, 0, Math.PI * 2);
+              ctx.fillStyle = i % 2 === 0 ? '#ff007f' : '#ff66b2';
+              ctx.fill();
+              ctx.strokeStyle = '#fff59d';
+              ctx.lineWidth = 2.5;
+              ctx.stroke();
+              ctx.restore();
+            }
+            ctx.restore();
+          };
+          drawLotus(180, 710, 0.9);
+          drawLotus(W - 180, 710, 0.9);
 
-        ctx.fillStyle = '#f9d976';
-        ctx.font = '900 44px "Noto Serif TC", serif';
-        ctx.fillText(title, W / 2, 128);
-
-        ctx.font = '900 72px "Noto Serif TC", serif';
-        ctx.fillStyle = '#ffd700';
-        ctx.fillText(age ? `${name} ${age}` : name, W / 2, 245);
-
-        ctx.fillStyle = '#fff8dc';
-        ctx.font = '700 38px "Noto Serif TC", serif';
-        const lines = wrapTextLines(ctx, body, W - 170).slice(0, 5);
-        const startY = 430 - ((lines.length - 1) * 58) / 2;
-        lines.forEach((line, i) => ctx.fillText(line, W / 2, startY + i * 58));
-
-        if (sender) {
-          ctx.fillStyle = '#f9d976';
-          ctx.font = '700 32px "Noto Serif TC", serif';
-          ctx.fillText(`${sender} 敬賀`, W / 2, 645);
+          bgLoadHint.textContent = '目前顯示：4. 荷花圖平安（高對比金光長輩圖後備版；可上傳底圖或放入 ./assets/lotus_peace.jpg）';
         }
-        ctx.fillStyle = '#d4af37';
-        ctx.font = '700 26px "Noto Serif TC", serif';
-        ctx.fillText(footer, W / 2, 710);
+      }
 
-      } else if (s === 'neon') {
-        // 4. 香港霓虹燈管風
-        ctx.fillStyle = '#090b1a';
-        ctx.fillRect(0, 0, W, H);
+      // 共用高對比長輩圖文字疊加
+      const rainbow = ctx.createLinearGradient(120, 0, 680, 0);
+      rainbow.addColorStop(0, '#ffea00');
+      rainbow.addColorStop(0.5, '#ffffff');
+      rainbow.addColorStop(1, '#ffd700');
 
-        // 紅藍霓虹外框
-        ctx.save();
-        ctx.shadowColor = '#ff007f';
-        ctx.shadowBlur = 24;
-        ctx.strokeStyle = '#ff2a85';
-        ctx.lineWidth = 10;
-        ctx.strokeRect(36, 36, W - 72, H - 72);
-        ctx.restore();
+      ctx.font = '900 48px "Noto Serif TC", "Noto Sans TC", sans-serif';
+      ctx.lineWidth = 10;
+      ctx.strokeStyle = '#3b0000';
+      ctx.strokeText(title, W / 2, 128);
+      ctx.fillStyle = rainbow;
+      ctx.fillText(title, W / 2, 128);
 
-        ctx.save();
-        ctx.shadowColor = '#00f5ff';
-        ctx.shadowBlur = 20;
-        ctx.strokeStyle = '#00f5ff';
-        ctx.lineWidth = 4;
-        ctx.strokeRect(56, 56, W - 112, H - 112);
+      const nm = age ? `${name}・${age}` : name;
+      ctx.font = '900 72px "Noto Serif TC", "Noto Sans TC", sans-serif';
+      ctx.lineWidth = 12;
+      ctx.strokeStyle = '#000000';
+      ctx.strokeText(nm, W / 2, 240);
+      ctx.fillStyle = '#ffff00';
+      ctx.fillText(nm, W / 2, 240);
 
-        ctx.font = '900 46px "Noto Sans TC", sans-serif';
-        ctx.fillStyle = '#00f5ff';
-        ctx.fillText(title, W / 2, 130);
-        ctx.restore();
-
-        ctx.save();
-        ctx.shadowColor = '#ff2a85';
-        ctx.shadowBlur = 28;
-        ctx.font = '900 68px "Noto Sans TC", sans-serif';
-        ctx.fillStyle = '#ff99cc';
-        ctx.fillText(age ? `${name}・${age}` : name, W / 2, 248);
-        ctx.restore();
-
-        ctx.font = '700 38px "Noto Sans TC", sans-serif';
+      ctx.font = '900 40px "Noto Sans TC", sans-serif';
+      const lines = wrapLines(ctx, body, W - 160).slice(0, 4);
+      const startY = 398 - ((lines.length - 1) * 56) / 2;
+      lines.forEach((line, i) => {
+        const y = startY + i * 56;
+        ctx.lineWidth = 9;
+        ctx.strokeStyle = '#000000';
+        ctx.strokeText(line, W / 2, y);
         ctx.fillStyle = '#ffffff';
-        const lines = wrapTextLines(ctx, body, W - 160).slice(0, 5);
-        const startY = 435 - ((lines.length - 1) * 56) / 2;
-        lines.forEach((line, i) => ctx.fillText(line, W / 2, startY + i * 56));
+        ctx.fillText(line, W / 2, y);
+      });
 
-        if (sender) {
-          ctx.fillStyle = '#ffe066';
-          ctx.font = '700 32px "Noto Sans TC", sans-serif';
-          ctx.fillText(`FROM ${sender}`, W / 2, 635);
-        }
-        ctx.fillStyle = '#00f5ff';
-        ctx.font = '700 24px "Noto Sans TC", sans-serif';
-        ctx.fillText(footer, W / 2, 700);
+      if (sender) {
+        ctx.font = '900 32px "Noto Sans TC", sans-serif';
+        ctx.lineWidth = 8;
+        ctx.strokeStyle = '#000000';
+        ctx.strokeText(`${sender} 敬賀`, W / 2, 540);
+        ctx.fillStyle = '#ffff66';
+        ctx.fillText(`${sender} 敬賀`, W / 2, 540);
+      }
 
-      } else if (s === 'minimal') {
-        // 5. 極簡雜誌封面風
-        ctx.fillStyle = '#faf7f2';
-        ctx.fillRect(0, 0, W, H);
-
-        ctx.strokeStyle = '#1f2937';
-        ctx.lineWidth = 2;
-        ctx.strokeRect(48, 48, W - 96, H - 96);
-
-        ctx.fillStyle = '#9ca3af';
-        ctx.font = '700 22px "Noto Sans TC", sans-serif';
-        ctx.fillText('BIRTHDAY EDITION · HONG KONG', W / 2, 102);
-
-        ctx.fillStyle = '#b91c1c';
-        ctx.font = '900 42px "Noto Serif TC", serif';
-        ctx.fillText(title, W / 2, 175);
-
-        ctx.fillStyle = '#111827';
-        ctx.font = '900 68px "Noto Serif TC", serif';
-        ctx.fillText(name, W / 2, 275);
-        if (age) {
-          ctx.fillStyle = '#d97706';
-          ctx.font = '700 28px "Noto Sans TC", sans-serif';
-          ctx.fillText(age, W / 2, 330);
-        }
-
-        ctx.fillStyle = '#374151';
-        ctx.font = '500 32px "Noto Sans TC", sans-serif';
-        const lines = wrapTextLines(ctx, body, W - 180).slice(0, 5);
-        const startY = 470 - ((lines.length - 1) * 50) / 2;
-        lines.forEach((line, i) => ctx.fillText(line, W / 2, startY + i * 50));
-
-        if (sender) {
-          ctx.fillStyle = '#111827';
-          ctx.font = '700 26px "Noto Serif TC", serif';
-          ctx.fillText(`— ${sender}`, W / 2, 650);
-        }
-
-      } else {
-        // 6. 水墨書法詩詞風
-        ctx.fillStyle = '#efe7d6';
-        ctx.fillRect(0, 0, W, H);
-
-        // 簡約水墨圓日
-        ctx.beginPath();
-        ctx.arc(620, 170, 72, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(180, 40, 40, 0.72)';
-        ctx.fill();
-
-        // 細黑框
-        ctx.strokeStyle = '#2d2926';
-        ctx.lineWidth = 4;
-        ctx.strokeRect(42, 42, W - 84, H - 84);
-
-        ctx.fillStyle = '#2d2926';
-        ctx.font = '900 44px "Noto Serif TC", serif';
-        ctx.fillText(title, W / 2, 130);
-
-        ctx.font = '900 66px "Noto Serif TC", serif';
-        ctx.fillStyle = '#1a1816';
-        ctx.fillText(age ? `${name}・${age}` : name, W / 2, 245);
-
-        ctx.font = '600 36px "Noto Serif TC", serif';
-        ctx.fillStyle = '#332e2a';
-        const lines = wrapTextLines(ctx, body, W - 180).slice(0, 5);
-        const startY = 430 - ((lines.length - 1) * 58) / 2;
-        lines.forEach((line, i) => ctx.fillText(line, W / 2, startY + i * 58));
-
-        if (sender) {
-          ctx.fillStyle = '#991b1b';
-          ctx.font = '700 30px "Noto Serif TC", serif';
-          ctx.fillText(`${sender} 敬賀`, W / 2, 650);
-        }
+      if (footer) {
+        ctx.font = '900 28px "Noto Sans TC", sans-serif';
+        ctx.lineWidth = 7;
+        ctx.strokeStyle = '#000000';
+        ctx.strokeText(footer, W / 2, 725);
+        ctx.fillStyle = '#ffe066';
+        ctx.fillText(footer, W / 2, 725);
       }
     }
 
-    // 款式按鈕綁定
+    // 風格按鈕切換
     document.querySelectorAll('.style-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.style-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        state.canvasStyle = btn.dataset.style;
+        document.querySelectorAll('.style-btn').forEach(b => {
+          b.className = 'style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold border-2 border-stone-500 bg-black/50 text-stone-200 text-left cursor-pointer transition';
+        });
+        const st = btn.dataset.style;
+        state.canvasStyle = st;
+        if (st === 'coconut') {
+          btn.className = 'style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-black border-4 border-[#ffff00] bg-black text-[#ffff00] text-left cursor-pointer transition';
+        } else if (st === 'dragon_phoenix') {
+          btn.className = 'style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-black border-4 border-[#ffd700] bg-red-800 text-[#ffff00] text-left cursor-pointer transition';
+        } else if (st === 'longevity_bun') {
+          btn.className = 'style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-black border-4 border-[#ffff00] bg-pink-600 text-white text-left cursor-pointer transition';
+        } else {
+          btn.className = 'style-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-black border-4 border-[#00ffff] bg-emerald-700 text-yellow-200 text-left cursor-pointer transition';
+        }
         drawCanvas();
       });
     });
 
-    // 即時重繪
+    // 自訂本機底圖上傳
+    const customBgUpload = document.getElementById('customBgUpload');
+    const resetBgUploadBtn = document.getElementById('resetBgUploadBtn');
+    customBgUpload.addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          state.customBgImage = img;
+          resetBgUploadBtn.classList.remove('hidden');
+          drawCanvas();
+          showToast('已套用自訂底圖！');
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+    resetBgUploadBtn.addEventListener('click', () => {
+      state.customBgImage = null;
+      customBgUpload.value = '';
+      resetBgUploadBtn.classList.add('hidden');
+      drawCanvas();
+      showToast('已還原預設風格底圖');
+    });
+
+    // 即時連動輸入框
     [recipientInput, ageInput, senderInput, canvasTitleInput, canvasBodyInput, canvasFooterInput].forEach(el => {
       el.addEventListener('input', () => {
         renderGreetings();
@@ -1514,50 +1555,30 @@
 
     document.getElementById('canvasRandomBtn').addEventListener('click', () => {
       const pick = GREETINGS_DATA[Math.floor(Math.random() * GREETINGS_DATA.length)];
-      canvasBodyInput.value = formatText(pick.text);
+      canvasBodyInput.value = formatTemplate(pick.text);
       drawCanvas();
-      showToast('已隨機更換賀詞！');
+      showToast('已隨機更換金句！');
     });
 
     // =========================================================
-    // 7.1 安全下載 PNG 與彈出圖片預覽 Modal（防 refresh / 手機長按）
+    // 6. 防 Refresh 下載 PNG + 手機長按儲存 Modal（無廣告）
     // =========================================================
     const saveImageModal = document.getElementById('saveImageModal');
     const savedPreviewImg = document.getElementById('savedPreviewImg');
 
-    function openSaveImageModal(imgSrc) {
+    function openSaveModal(imgSrc) {
       savedPreviewImg.src = imgSrc;
       saveImageModal.classList.remove('hidden');
       saveImageModal.classList.add('flex');
     }
 
-    function closeSaveImageModal(e) {
+    function closeSaveModal(e) {
       if (e) {
         e.preventDefault();
         e.stopPropagation();
       }
       saveImageModal.classList.add('hidden');
       saveImageModal.classList.remove('flex');
-    }
-
-    function triggerBlobDownload(blob, filename) {
-      try {
-        const url = URL.createObjectURL(blob);
-        const link = document.createElement('a');
-        link.href = url;
-        link.download = filename;
-        link.rel = 'noopener noreferrer';
-        link.style.display = 'none';
-        document.body.appendChild(link);
-        link.click();
-        setTimeout(() => {
-          document.body.removeChild(link);
-          URL.revokeObjectURL(url);
-        }, 500);
-        return true;
-      } catch (err) {
-        return false;
-      }
     }
 
     function handlePngExport(e, shouldDownload) {
@@ -1569,134 +1590,128 @@
       const safeName = (recipientInput.value || '祝壽圖').trim().replace(/[\\/:*?"<>|]/g, '_');
       const filename = `香港祝壽神器_${safeName}.png`;
 
-      const fallbackWithDataUrl = () => {
+      const fallbackDataUrl = () => {
         try {
           const dataUrl = canvas.toDataURL('image/png');
-          openSaveImageModal(dataUrl);
+          openSaveModal(dataUrl);
           if (shouldDownload) {
-            const link = document.createElement('a');
-            link.href = dataUrl;
-            link.download = filename;
-            link.rel = 'noopener noreferrer';
-            link.style.display = 'none';
-            document.body.appendChild(link);
-            link.click();
-            setTimeout(() => document.body.removeChild(link), 300);
-            showToast('已嘗試下載，你亦可於視窗長按/右鍵儲存圖片！');
-          } else {
-            showToast('已彈出祝壽圖，長按或右鍵即可儲存！');
+            const a = document.createElement('a');
+            a.href = dataUrl;
+            a.download = filename;
+            a.style.display = 'none';
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => document.body.removeChild(a), 300);
           }
         } catch (err) {
-          showToast('圖片生成失敗，請再試一次');
+          showToast('圖片匯出失敗（如使用外部網域圖片，請改用本機上傳）');
         }
       };
 
       if (canvas.toBlob) {
         canvas.toBlob((blob) => {
           if (!blob) {
-            fallbackWithDataUrl();
+            fallbackDataUrl();
             return;
           }
-          const dataUrl = canvas.toDataURL('image/png');
-          openSaveImageModal(dataUrl);
+          try {
+            const dataUrl = canvas.toDataURL('image/png');
+            openSaveModal(dataUrl);
+          } catch (err) {
+            const blobUrl = URL.createObjectURL(blob);
+            openSaveModal(blobUrl);
+          }
           if (shouldDownload) {
-            triggerBlobDownload(blob, filename);
-            showToast('已觸發下載，你亦可長按/右鍵儲存圖片！');
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            a.style.display = 'none';
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => {
+              document.body.removeChild(a);
+              URL.revokeObjectURL(url);
+            }, 600);
+            showToast('已觸發下載，你亦可於視窗長按圖片儲存！');
           } else {
-            showToast('已彈出祝壽圖，長按或右鍵即可儲存！');
+            showToast('已打開高清預覽，手機用戶請長按圖片儲存！');
           }
         }, 'image/png');
       } else {
-        fallbackWithDataUrl();
+        fallbackDataUrl();
       }
     }
 
     document.getElementById('downloadPngBtn').addEventListener('click', (e) => handlePngExport(e, true));
-    document.getElementById('previewImageModalBtn').addEventListener('click', (e) => handlePngExport(e, false));
-    document.getElementById('closeSaveImageModalBtn').addEventListener('click', closeSaveImageModal);
-    document.getElementById('modalDoneBtn').addEventListener('click', closeSaveImageModal);
+    document.getElementById('openModalOnlyBtn').addEventListener('click', (e) => handlePngExport(e, false));
+    document.getElementById('closeModalBtn').addEventListener('click', closeSaveModal);
+    document.getElementById('modalDoneBtn').addEventListener('click', closeSaveModal);
     saveImageModal.addEventListener('click', (e) => {
-      if (e.target === saveImageModal) {
-        closeSaveImageModal(e);
-      }
+      if (e.target === saveImageModal) closeSaveModal(e);
     });
 
     // =========================================================
-    // 8. BYOK (自備 Gemini API Key) 設定與呼叫
+    // 7. 可摺疊 BYOK Gemini API Key 面板
     // =========================================================
-    const aiModal = document.getElementById('aiModal');
+    const toggleAiPanelBtn = document.getElementById('toggleAiPanelBtn');
+    const aiPanelBody = document.getElementById('aiPanelBody');
+    const aiChevron = document.getElementById('aiChevron');
     const apiKeyInput = document.getElementById('apiKeyInput');
-    const aiStatusDot = document.getElementById('aiStatusDot');
-    const aiPanelStatus = document.getElementById('aiPanelStatus');
+    const aiStatusBadge = document.getElementById('aiStatusBadge');
 
-    function updateAiStatusUI() {
+    function updateAiBadge() {
       if (state.apiKey) {
-        aiStatusDot.classList.remove('bg-gray-400');
-        aiStatusDot.classList.add('bg-green-400');
-        aiStatusDot.title = '已儲存 API Key';
-        aiPanelStatus.textContent = '已就緒（使用你的本機 Key）';
-        aiPanelStatus.className = 'text-xs font-bold px-2 py-0.5 rounded-full bg-green-600 text-white';
+        aiStatusBadge.textContent = '已填 Key';
+        aiStatusBadge.className = 'text-[11px] font-black px-2 py-0.5 rounded-full bg-emerald-400 text-black';
       } else {
-        aiStatusDot.classList.add('bg-gray-400');
-        aiStatusDot.classList.remove('bg-green-400');
-        aiStatusDot.title = '未設定 API Key';
-        aiPanelStatus.textContent = '尚未填入 API Key';
-        aiPanelStatus.className = 'text-xs font-bold px-2 py-0.5 rounded-full bg-gray-600 text-white';
+        aiStatusBadge.textContent = '選用';
+        aiStatusBadge.className = 'text-[11px] font-black px-2 py-0.5 rounded-full bg-stone-700 text-yellow-300';
       }
     }
 
-    function openAiModal() {
-      apiKeyInput.value = state.apiKey;
-      aiModal.classList.remove('hidden');
-      aiModal.classList.add('flex');
-    }
-    function closeAiModal() {
-      aiModal.classList.add('hidden');
-      aiModal.classList.remove('flex');
-    }
-
-    document.getElementById('openAiModalBtn').addEventListener('click', openAiModal);
-    document.getElementById('aiQuickOpenKeyBtn').addEventListener('click', openAiModal);
-    document.getElementById('closeAiModalBtn').addEventListener('click', closeAiModal);
+    toggleAiPanelBtn.addEventListener('click', () => {
+      const isHidden = aiPanelBody.classList.contains('hidden');
+      aiPanelBody.classList.toggle('hidden');
+      aiChevron.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+      if (isHidden) apiKeyInput.value = state.apiKey;
+    });
 
     document.getElementById('saveApiKeyBtn').addEventListener('click', () => {
       state.apiKey = apiKeyInput.value.trim();
       localStorage.setItem('hk_bday_gemini_key', state.apiKey);
-      updateAiStatusUI();
-      closeAiModal();
-      showToast(state.apiKey ? 'API Key 已儲存至本機瀏覽器！' : '已清除 API Key');
+      updateAiBadge();
+      showToast(state.apiKey ? 'API Key 已儲存至本機瀏覽器' : '已清除 API Key');
     });
 
     document.getElementById('clearApiKeyBtn').addEventListener('click', () => {
       state.apiKey = '';
       apiKeyInput.value = '';
       localStorage.removeItem('hk_bday_gemini_key');
-      updateAiStatusUI();
+      updateAiBadge();
       showToast('已清除本機 API Key');
     });
 
     document.getElementById('aiGenerateBtn').addEventListener('click', async () => {
       if (!state.apiKey) {
-        openAiModal();
-        showToast('請先填入你自己的 Gemini API Key（免費申請）');
+        showToast('請先填入你自己的 Gemini API Key');
         return;
       }
-
       const keywords = (document.getElementById('aiKeywordsInput').value || '身體健康、開心').trim();
       const style = document.getElementById('aiStyleSelect').value;
       const name = (recipientInput.value || '陳太').trim();
       const age = (ageInput.value || '').trim();
-      const resultBox = document.getElementById('aiResultBox');
-      const resultActions = document.getElementById('aiResultActions');
+      const box = document.getElementById('aiResultBox');
+      const actions = document.getElementById('aiResultActions');
 
-      resultBox.classList.remove('hidden');
-      resultActions.classList.add('hidden');
-      resultBox.textContent = 'AI 正在幫你度身作賀詞中，請稍候…';
+      box.classList.remove('hidden');
+      actions.classList.add('hidden');
+      box.textContent = 'AI 正在幫你度身作賀詞，請稍候…';
 
-      const prompt = `你係一位精通香港廣東話文化嘅祝壽文案大師。請為壽星「${name}」（歲數：${age || '無指定'}）寫一段適合 WhatsApp 傳送嘅祝壽詞。
+      const prompt = `你係香港廣東話祝壽文案高手。請為壽星「${name}」（歲數：${age || '無指定'}）寫一段適合 WhatsApp 發送嘅祝壽詞。
 關鍵字／興趣：${keywords}
-指定風格：${style}
-要求：必須使用正宗香港繁體中文（唔好用簡體字），字數 80 字內，氣氛開心吉利，可直接複製發送。`;
+風格：${style}
+要求：正宗香港繁體中文，80 字內，語氣自然吉利，切勿寫出任何虛構歌詞或古詩詞出處，可直接複製發送。`;
 
       try {
         const res = await fetch(
@@ -1704,50 +1719,44 @@
           {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: prompt }] }]
-            })
+            body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
           }
         );
-
         const data = await res.json();
-        if (!res.ok) {
-          throw new Error(data.error?.message || 'API 請求失敗，請檢查 Key 是否正確');
-        }
+        if (!res.ok) throw new Error(data.error?.message || 'API 請求失敗');
         const text = data.candidates?.[0]?.content?.parts?.[0]?.text || '生成失敗，請再試一次。';
         state.lastAiText = text.trim();
-        resultBox.textContent = state.lastAiText;
-        resultActions.classList.remove('hidden');
+        box.textContent = state.lastAiText;
+        actions.classList.remove('hidden');
       } catch (err) {
-        resultBox.textContent = `出錯了：${err.message}`;
+        box.textContent = `出錯了：${err.message}`;
       }
     });
 
-    document.getElementById('aiAddToBasketBtn').addEventListener('click', () => {
-      if (state.lastAiText) addToBasket(state.lastAiText);
+    document.getElementById('aiAddBtn').addEventListener('click', () => {
+      if (state.lastAiText) addToBasket(state.lastAiText, '');
     });
-    document.getElementById('aiApplyToCanvasBtn').addEventListener('click', () => {
+    document.getElementById('aiToCanvasBtn').addEventListener('click', () => {
       if (state.lastAiText) {
         canvasBodyInput.value = state.lastAiText;
         drawCanvas();
-        document.getElementById('pngGeneratorSection').scrollIntoView({ behavior: 'smooth' });
-        showToast('已套用 AI 賀詞到 PNG 整圖！');
+        document.getElementById('pngSection').scrollIntoView({ behavior: 'smooth' });
+        showToast('已套用到 PNG 祝壽圖！');
       }
     });
-    document.getElementById('aiCopyResultBtn').addEventListener('click', () => {
+    document.getElementById('aiCopyBtn').addEventListener('click', () => {
       if (state.lastAiText) copyTextToClipboard(state.lastAiText);
     });
 
     // =========================================================
-    // 9. 初始化啟動
+    // 8. 啟動初始化
     // =========================================================
     window.onload = function () {
-      initSeasonalBadge();
-      applyTheme(state.theme);
-      updateAiStatusUI();
+      updateAiBadge();
       renderCategories();
       renderGreetings();
       renderBasket();
+      preloadAssetBackgrounds();
       drawCanvas();
     };
   </script>
